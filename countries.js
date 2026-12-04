@@ -36,7 +36,9 @@ const COUNTRIES = {
   "Saudi Arabia":   { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Emblem_of_Saudi_Arabia.svg", lat: 23.9, lon: 45.1, matchRegion: "Middle East" },
   "United Arab Emirates": { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Emblem_of_the_United_Arab_Emirates.svg", lat: 23.4, lon: 53.8, matchRegion: "Middle East" },
   "Qatar":          { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Emblem_of_Qatar.svg", lat: 25.3, lon: 51.2, matchRegion: "Middle East" },
-  "Kuwait":         { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Emblem_of_Kuwait.svg", lat: 29.3, lon: 47.5, matchRegion: "Middle East" }
+  "Kuwait":         { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Emblem_of_Kuwait.svg", lat: 29.3, lon: 47.5, matchRegion: "Middle East" },
+  "Canada":         { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:Coat_of_arms_of_Canada.svg", lat: 56.1, lon: -106.3, matchRegion: "Global" },
+  "Taiwan":         { coatOfArms: "https://commons.wikimedia.org/wiki/Special:FilePath/File:National_Emblem_of_the_Republic_of_China.svg", lat: 23.7, lon: 121.0, matchRegion: "Global" }
 };
 // NOTE: matchRegion is approximate. events.json only tags broad regions
 // today ("Middle East" | "Global" | "United States" | "Europe /

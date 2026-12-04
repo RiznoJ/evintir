@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-04",
   "note": "Hand-curated updates on cryptology, intelligence, and quantum: cryptography and post-quantum migration, cryptanalysis, signals intelligence, steganography and covert channels, and quantum computing. Public sources only. Each entry separates sourced reporting from assessment and ends with the debate, presenting competing positions as their holders argue them. Entries do not assess the status of any specific U.S. system.",
   "entries": [
     {
@@ -99,6 +99,11 @@
         {
           "label": "Pugh et al., Airborne demonstration of a QKD receiver payload, Quantum Science and Technology (2017)",
           "url": "https://doi.org/10.1088/2058-9565/aa701f"
+        },
+        {
+          "label": "The Quantum Insider — Thales Alenia Space TeQuantS amendments (Nov. 30, 2026)",
+          "url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "draft": false
         }
       ],
       "updates": [
@@ -111,9 +116,14 @@
           "date": "2026-11-18",
           "text": "At SC26, a consortium showed an '8,000 km' Chicago–Amsterdam–Bilbao quantum-safe link. Hype check: QKD (Luxquanta CV-QKD) ran only on links under 1 km at the Chicago show floor and 25 km in Bilbao. The ~1,200 km and ~7,000 km legs, including the ocean crossing, used ML-KEM post-quantum cryptography, with Ciena optical encryption. Self-reported by the consortium.",
           "draft": false
+        },
+        {
+          "date": "2026-11-30",
+          "draft": false,
+          "text": "Thales Alenia Space signed two ESA contract amendments for TeQuantS (ARTES program, supported by CNES) to test an entangled-photon source and satellite-to-ground time synchronization, toward the planned QINSAT demonstration satellite. No contract value disclosed (company release)."
         }
       ],
-      "updated": "2026-11-18"
+      "updated": "2026-11-30"
     },
     {
       "id": "pqc-001",
@@ -298,6 +308,36 @@
         {
           "label": "PostQuantum.com — NIST IR 8547 final: what changed from the draft (secondary)",
           "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/"
+        },
+        {
+          "label": "Bank of England — Effective practices: quantum computing (Nov. 19, 2026)",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+          "draft": false
+        },
+        {
+          "label": "eWeek — South Korea moves PQC deadline to 2031",
+          "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/",
+          "draft": false
+        },
+        {
+          "label": "Calcalist — Microsoft's Israeli quantum-readiness team",
+          "url": "https://www.calcalistech.com/ctechnews/article/r1akl00bj7e",
+          "draft": false
+        },
+        {
+          "label": "NSA — Advises immediate transition to post-quantum cryptography (Dec. 2, 2026)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "draft": false
+        },
+        {
+          "label": "NIST — Statement on recent research and cryptographic security (Dec. 3, 2026)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "draft": false
+        },
+        {
+          "label": "OpenAI — Joint statement on post-quantum cryptography (Dec. 2, 2026)",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "draft": false
         }
       ],
       "debate": {
@@ -335,7 +375,7 @@
         "synthesis": "The skeptic and the urgent case can both be right: no machine today is close, and the machine required keeps getting smaller. Planning happens in that gap.",
         "openQuestion": "Is 2035 set by the threat or by capacity? NSM-10's wording is \"mitigating as much of the quantum risk as is feasible by 2035.\" That phrasing concedes the goal is bounded by how fast the government can migrate, not by any forecast of quantum progress. If a cryptographically relevant quantum computer arrives earlier than expected, the binding constraint will not be the algorithms, which already exist. It will be acquisition speed, and the equipment bought before January 2027."
       },
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "updates": [
         {
           "date": "2026-10-01",
@@ -377,6 +417,46 @@
           "date": "2026-11-19",
           "text": "IOSCO report PD833: most securities firms and regulators are still at the inventory stage, and few are testing. It notes that Israel directed banks and licensed payment providers to prepare formal quantum-readiness plans, and it warns against 'quantum washing.' The view that firms should prepare for a cryptographically relevant quantum computer within five years is attributed to some industry participants, not to IOSCO.",
           "draft": false
+        },
+        {
+          "date": "2026-11-19",
+          "draft": false,
+          "text": "UK: the PRA, FCA and Bank of England published non-binding 'effective practices' on quantum cyber risk: board-approved migration plans with milestones, a cryptographic inventory including suppliers, harvest-now-decrypt-later prioritization, hybrid as an interim step. No deadlines. See pqc-002 for the allied comparison."
+        },
+        {
+          "date": "2026-11-16",
+          "draft": true,
+          "text": "South Korea: NIS and the National Security Research Institute released draft cryptographic standards and a PQC transition guide that move the migration deadline for critical systems from 2035 to 2031. Final versions due in the first half of 2027 (Herald Business; eWeek)."
+        },
+        {
+          "date": "2026-11-25",
+          "draft": false,
+          "text": "Spain's CCN published a national PQC roadmap: plans and inventories by May 31, 2027; high-risk systems by Dec. 31, 2030; medium-risk by Dec. 31, 2035. Germany's BMI, digital ministry and BSI set the same 2030/2035 split on Oct. 12, and BSI's TR-02102-1 (2026-01) recommends hybrid schemes, confirming the position this entry listed as reported (see p21). Allied dates now cluster at 2030–2031 for high-risk systems and 2035 for the rest."
+        },
+        {
+          "date": "2026-11-30",
+          "draft": false,
+          "text": "Anthropic published a quantum algorithm against some structured-lattice problems, the family under ML-KEM and ML-DSA. Independent reviewers (CIRG) call it 'galactic' and far short of breaking the standards. CNSA 2.0 already requires the highest parameter sets, ML-KEM-1024 and ML-DSA-87, which is what the reviewers recommend. CIRG also recommends hybrid designs, which CNSA 2.0 steers national security systems away from. The result is the kind of event this entry's indicators named as a test of the hybrid debate, though at 'galactic' cost it does not settle it. See lat-001."
+        },
+        {
+          "date": "2026-11-23",
+          "draft": false,
+          "text": "Calcalist reports (unnamed sourcing) that Microsoft is building a team in Israel, led by Inbar Badian, to develop AI tools that map and prioritize vulnerable cryptography; Microsoft aims to move its own products to quantum-resistant encryption by 2029."
+        },
+        {
+          "date": "2026-11-16",
+          "draft": false,
+          "text": "South Korea (addendum to the Nov. 16 entry above): per Herald Business and eWeek, the NIS and National Security Research Institute drafts move the critical-system deadline from 2035 to 2031. Final versions due in the first half of 2027 (Herald Business; eWeek)."
+        },
+        {
+          "date": "2026-12-02",
+          "draft": false,
+          "text": "NSA told national security system owners, operators and vendors to 'immediately accelerate' the transition to PQC, citing 'Frontier SI companies' that disclosed recent discoveries affecting 'some cryptographic systems.' No new deadlines; the CNSA 2.0 dates above stand. A joint ONCD/NSA/CISA statement said recent advances 'do not present an immediate and widespread threat.' Eight companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) issued a joint statement backing faster migration."
+        },
+        {
+          "date": "2026-12-03",
+          "draft": false,
+          "text": "NIST said it has assessed the research results reported by Anthropic and 'remains confident' in its PQC standards, with no parameter changes, and that it will 'soon release a revised and more aggressive deprecation timeline' for quantum-vulnerable algorithms. That would supersede the draft IR 8547 dates. See lat-001 and pqc-002."
         }
       ]
     },
@@ -494,6 +574,21 @@
         {
           "label": "R&D World — can a useful quantum computer exist by 2033?",
           "url": "https://www.rdworldonline.com/darpas-quantum-benchmarking-push-can-a-useful-quantum-computer-exist-by-2033/"
+        },
+        {
+          "label": "NIST — Commerce finalizes CHIPS R&D award to Diraq (Nov. 24, 2026)",
+          "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq",
+          "draft": false
+        },
+        {
+          "label": "QuTech — qubit based on Majorana quasiparticles (Nov. 25, 2026)",
+          "url": "https://qutech.nl/2026/11/25/qutech-demonstrates-a-qubit-based-on-majorana-quasiparticles/",
+          "draft": false
+        },
+        {
+          "label": "The Quantum Insider — Diraq advances to QBI Stage C (Oct. 8, 2026)",
+          "url": "https://thequantuminsider.com/2026/10/08/diraq-advances-to-final-stage-of-darpa-quantum-benchmarking-initiative/",
+          "draft": false
         }
       ],
       "updates": [
@@ -516,9 +611,19 @@
           "date": "2026-11-18",
           "text": "Alice & Bob updated its roadmap: 200 logical qubits by 2030 from about 3,600 cat qubits (previous target: 100), and a 2034 'Neon' system of 2,048 logical qubits aimed at RSA-2048 stress-testing. Company-reported, with no logical error rates given; results drawn from France's PROQCIMA program.",
           "draft": false
+        },
+        {
+          "date": "2026-11-24",
+          "draft": false,
+          "text": "Commerce finalized a CHIPS R&D award of up to $38 million to Diraq, also a DARPA QBI Stage C performer (The Quantum Insider), for silicon spin-qubit manufacturing research (NIST release)."
+        },
+        {
+          "date": "2026-11-25",
+          "draft": false,
+          "text": "QuTech reported in Nature the first parity qubit built from coupled minimal Kitaev chains, a step toward Majorana-based (topological) qubits. Oscillations decayed within tens of nanoseconds; the lab describes the protection as limited. Useful as a check on topological-qubit claims, not a milestone toward a working processor."
         }
       ],
-      "updated": "2026-11-18"
+      "updated": "2026-11-25"
     },
     {
       "id": "kc-001",
@@ -624,9 +729,14 @@
         {
           "label": "Security Affairs — FBI attributes Bybit hack to TraderTraitor (2025)",
           "url": "https://securityaffairs.com/174735/cyber-crime/fbi-north-korea-responsible-bybit-hack.html"
+        },
+        {
+          "label": "CoinDesk — Binance serves court order via 23,444 bitcoin payments (Dec. 2, 2026)",
+          "url": "https://coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+          "draft": false
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-02",
       "updates": [
         {
           "date": "2026-11-03",
@@ -659,6 +769,11 @@
           "date": "2026-11-18",
           "text": "A Threat Disruption Center launched for the Homeland Security Task Force (30+ federal agencies, 440+ state and local), with TRM Labs on a roughly $95 million one-year non-competed deal (Bloomberg via Claims Journal). Reported FBI figure: about $21 billion in cybercrime losses last year, more than half involving crypto. No DHS or White House primary yet.",
           "draft": false
+        },
+        {
+          "date": "2026-12-02",
+          "draft": false,
+          "text": "Binance's custodian, Nest Clearing and Custody, obtained Abu Dhabi Global Market Courts orders (dated Nov. 18) freezing up to $6.5 billion (above the roughly $6.3 billion Binance reported as affected; the orders are unpublished, so the basis for the figure is unknown) and requiring return within 14 days unless a sworn good-faith statement is filed. Its lawyers served the orders on-chain through 23,444 tiny bitcoin payments. CoinDesk traced 19 wallets holding about 18,270 BTC (about $1.1 billion). Court orders described, not published."
         }
       ],
       "debate": {
@@ -859,6 +974,16 @@
         {
           "label": "United24 — Finland's intelligence chief on Baltic cable pattern (Jan. 2026, secondary)",
           "url": "https://united24media.com/latest-news/finland-warns-russia-may-keep-targeting-baltic-sea-cables-in-shadow-campaign-15243"
+        },
+        {
+          "label": "Dawn — PEACE cable shunt fault, repairs to Dec. 10 (Dec. 2, 2026)",
+          "url": "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta",
+          "draft": false
+        },
+        {
+          "label": "SubTel Forum — EAC1 repair notice off eastern Taiwan",
+          "url": "https://subtelforum.com/?p=31805",
+          "draft": false
         }
       ],
       "updates": [
@@ -873,8 +998,14 @@
         {
           "date": "2026-11-18",
           "text": "Pakistan's PTA reported an SMW5 cable fault about 11 km offshore; traffic was rerouted, and NetBlocks and Cloudflare showed national HTTP traffic down as much as 36%. On Nov. 21 Transworld told customers it aims to finish repairs by Dec. 6 (Dawn). The cause has not been stated, and no one has claimed sabotage. Claims online linking it to the IRGC or Hormuz are unsupported."
+        },
+        {
+          "date": "2026-12-01",
+          "draft": false,
+          "text": "Pakistan's telecom regulator reported a shunt fault (an electrical short to seawater) on the PEACE cable, with repairs through Dec. 10 and traffic rerouted. SMW5 was declared repaired on Nov. 28 with no cause stated. Off eastern Taiwan, an EAC1 repair window runs Nov. 10 to Dec. 20 for a fault first reported Aug. 26 (Maritime and Port Bureau notice via SubTel Forum). No sabotage has been alleged in any of the three."
         }
-      ]
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "pnt-001",
@@ -1010,6 +1141,21 @@
         {
           "label": "GPS World — Q-CTRL and Lockheed to develop quantum navigation for DARPA (Aug. 2025)",
           "url": "https://www.gpsworld.com/q-ctrl-lockheed-to-develop-quantum-navigation-for-darpa/"
+        },
+        {
+          "label": "MIT Lincoln Laboratory — quantum magnetic navigation sensor transitions to industry",
+          "url": "https://www.ll.mit.edu/news/quantum-magnetic-navigation-sensor-transitions-industry",
+          "draft": false
+        },
+        {
+          "label": "ADS Advance — North Sea GPS interference",
+          "url": "https://www.adsadvance.co.uk/north-sea-gps-interference-russian-warship/",
+          "draft": false
+        },
+        {
+          "label": "NK News — South Korea to install 3 navigation stations (Dec. 1, 2026)",
+          "url": "https://www.nknews.org/2026/12/south-korea-to-install-3-navigation-stations-to-counter-north-korean-gps-jamming/",
+          "draft": false
         }
       ],
       "updates": [
@@ -1024,8 +1170,24 @@
         {
           "date": "2026-11-19",
           "text": "UN News on a UNIDIR dialogue: UNIDIR cites a 500% rise in GPS spoofing in civil aviation from January to August 2024 and record maritime jamming in early 2026 during the Middle East crisis. A UN Security Council high-level meeting on emerging technology is scheduled for late November. No UN action yet."
+        },
+        {
+          "date": "2026-11-09",
+          "draft": false,
+          "text": "MIT Lincoln Laboratory reported that it transferred its diamond (NV-center) vector magnetometer for magnetic-anomaly navigation to Frequency Electronics in 2025 through DIU's Transition of Quantum Sensing program, after AFRL-funded work since 2023. The lab reports twice the accuracy of scalar magnetometers in a 2022 flight test (lab-reported)."
+        },
+        {
+          "date": "2026-11-09",
+          "draft": false,
+          "text": "About 140 aircraft over the North Sea, up to 92 at once, lost GNSS for about 19 minutes (Hexbird analysis via ADS Advance). Outside analysts suspect a passing Russian warship escort; no government has attributed it, and NATS said it received no pilot reports. Low confidence on cause."
+        },
+        {
+          "date": "2026-12-01",
+          "draft": false,
+          "text": "South Korea's Oceans Ministry plans three more eLoran stations on its east and south coasts and says 78 vessels were affected by North Korean GPS disruption in 2026 (ministry statement to NK News). eLoran is a high-power, ground-based radio backup that exists today; quantum navigation is the longer-term complement."
         }
-      ]
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "pre-001",
@@ -1248,6 +1410,16 @@
         {
           "date": "2026-11-11",
           "text": "Check Point reported a China-nexus framework, 'CopperDragon', at three or more Latin American telecoms and called any link to Salt Typhoon 'unclear'. This is vendor reporting only."
+        },
+        {
+          "date": "2026-11-25",
+          "draft": false,
+          "text": "Microsoft named Salt Typhoon among six state-sponsored and financially motivated actors it saw using ARTEX, an open-sourced AI agent framework for intrusion (Microsoft attribution; see ai-002)."
+        },
+        {
+          "date": "2026-12-01",
+          "draft": false,
+          "text": "Canada's Bill C-22 (lawful access): the Senate national security committee reported the bill with amendments on Nov. 26, adopting 11 of 19 proposed, including a 'necessary and proportionate' test and a revised 'systemic vulnerability' definition; a limit on metadata retention failed 6–6 (per Michael Geist). The Senate adopted the report Dec. 1; Senate third reading is pending, and if it passes, the House must then consider the Senate amendments (LEGISinfo)."
         }
       ],
       "sources": [
@@ -1278,8 +1450,19 @@
         {
           "label": "Tech Times — Senate hearing on C-22 (Nov. 16, 2026)",
           "url": "https://techtimes.com/articles/330786/20261116/canada-bill-c-22-could-force-apps-build-intercept-tools-senate-hear-signal-meta-monday.htm"
+        },
+        {
+          "label": "LEGISinfo — Bill C-22 status",
+          "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+          "draft": false
+        },
+        {
+          "label": "Michael Geist — Senate committee completes C-22 review (Nov. 2026)",
+          "url": "https://www.michaelgeist.ca/2026/11/doubling-down-on-metadata-senate-committee-completes-bill-c-22-review-with-limited-changes-to-lawful-access/",
+          "draft": false
         }
-      ]
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "ver-001",
@@ -1465,7 +1648,20 @@
           "label": "The New Stack — how the patch-diffing pipeline works",
           "url": "https://thenewstack.io/?p=22843793"
         }
-      ]
+      ],
+      "updates": [
+        {
+          "date": "2026-10-08",
+          "draft": false,
+          "text": "Joint advisory AA26-281A described Integrity Technology Group (tracked as Flax Typhoon) combining automated scanning with hands-on exploitation, using router and IoT botnets as relays and stealing email through Exchange and Microsoft 365 (details via secondary summaries; cisa.gov blocked automated reading). Automation was already part of attributed state tradecraft before ARTEX."
+        },
+        {
+          "date": "2026-12-01",
+          "draft": false,
+          "text": "The trend this entry described has now produced government warnings from three countries and a confirmed compromise of Canadian federal networks that the government says appears to involve AI-enabled tools. See ai-002."
+        }
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "st-001",
@@ -1576,6 +1772,535 @@
         {
           "label": "Anduril job posting — Senior Certification Engineer (PQC validation), via Teal",
           "url": "https://www.tealhq.com/job/senior-certification-engineer_7ea1ab8858ede724bd2c0eda6edaa3f74fba1"
+        }
+      ]
+    },
+    {
+      "id": "ai-002",
+      "draft": false,
+      "topic": "AI-Enabled Cyber Operations",
+      "actor": "Microsoft; FBI; CISA; UK NCSC; Canadian Centre for Cyber Security; Government of Canada",
+      "country": "United States",
+      "type": "Government and industry threat reporting",
+      "status": "Ongoing (incidents unfolding)",
+      "date": "2026-12-01",
+      "confidence": "High (what agencies and Microsoft published) · Low (any link between ARTEX and the Canadian breach)",
+      "title": "ARTEX: Four Agencies and Microsoft Warn in Three Weeks, Then Canada Confirms a Compromise",
+      "bottomLine": "Between Nov. 13 and Nov. 30, the FBI, Canada's Cyber Centre, the UK NCSC and CISA all published warnings about agentic offensive frameworks, led by an open-sourced tool called ARTEX, and Microsoft named six actors using it, a mix of state-sponsored and financially motivated groups. On Dec. 1 Prime Minister Mark Carney confirmed 'there's some data compromised' in activity the government says appears to involve AI-enabled tools, including a Global Affairs export-permit system. The agencies agree that the techniques are familiar and the pace is new, which puts the pressure on how fast defenders can act.",
+      "requires": [
+        "The tool. FBI FLASH-20261113-001 (Nov. 13) says ARTEX was released on GitHub in July 2026 by a user named 'Autumn-27' and removed on Oct. 8; forks, mirrors and a commercial 'ARTEX PRO' remain. The FBI counted more than 1,600 publicly exposed ARTEX consoles in early November, activity since at least August, and some intrusions that went from targeting to privileged access in under three hours. Sectors listed: financial services, government, technology, defense, semiconductors, energy, healthcare, manufacturing, telecommunications and legal.",
+        "Who uses it, per Microsoft (Nov. 25). Microsoft describes 'both state-sponsored and financially motivated threat actors': Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon. In Microsoft's naming system 'Typhoon' denotes China-based actors and 'Sleet' North Korea-based actors; 'Storm' marks clusters not yet assigned to a named group, though Microsoft may give a suspected origin, as it does in linking Storm-0940 to China. One Storm-0940 campaign logged more than 151,000 failed sign-ins, peaking at 2,900 a minute. In one case an agent went from a GitHub secret search to Azure Key Vault data in five minutes. Microsoft says the Chinese firm ThreatBook claimed ownership of ARTEX and sells ARTEX Pro; that claim is sourced to Microsoft only. These attributions are Microsoft's, not a government's. They also sit uneasily with Google GTIG's November assessment (ai-001) that stealth-focused state services are less likely to rely on noisy agent frameworks in targeted environments; Microsoft does not say whether the state actors used ARTEX against targeted or broad victim sets.",
+        "Allied government reporting. Canada's Cyber Centre (Nov. 21): of the AI offensive-tool infrastructure it observed, about 46% was ARTEX, 28% CyberStrikeAI and 14% PentAGI; ARTEX was copied more than 12,000 times before it went closed-source; activity against Canadian organizations is 'not an indication of compromise' and is unattributed; the tools are 'not yet fully autonomous.' UK NCSC (Nov. 24): a 'marked rise' in AI-assisted attacks since September, though 'none of the weaknesses being exploited are new or novel.' CISA (Nov. 30; the Cyber Centre reportedly contributed): 'numerous' incidents across federal, state and local agencies and critical infrastructure; the frameworks 'do not change the tactics, techniques, and procedures' but let actors 'operate at a greater speed and scale.' No government product makes its own state attribution for the general trend; the Cyber Centre relays Microsoft's PRC link for Storm-0940 without adopting it.",
+        "The Canadian case. Treasury Board's Chief Information Officer said on Nov. 30 that the government had 'detected unauthorized activity within its networks' over several weeks that 'appears to be the result of malicious cyber threat actors using AI-enabled tools,' and that public web pages might be taken offline. On Dec. 1 Foreign Minister Anita Anand said more than 125,000 documents and more than 4,600 individuals and organizations were affected in NEXCOL, Global Affairs' export-permit system; Prime Minister Mark Carney said 'there's some data compromised'; Defence Minister David McGuinty said 'a few' departments, including National Defence, were affected. No actor has been named, and no official has linked the incident to ARTEX.",
+        "A second data point. Taiwan's Chunghwa Telecom told the SEC on Nov. 30 that an 'AI-assisted cyberattack by external hackers' reached a system outside its critical infrastructure, and about 46,000 prize-draw records (names, national ID numbers, phone numbers) may have been accessed; the company says it has no evidence they were leaked or misused. No attribution."
+      ],
+      "keyDates": [
+        {
+          "date": "2026-07-01",
+          "label": "ARTEX released on GitHub (month per FBI)"
+        },
+        {
+          "date": "2026-10-08",
+          "label": "ARTEX repository removed"
+        },
+        {
+          "date": "2026-11-13",
+          "label": "FBI FLASH on ARTEX"
+        },
+        {
+          "date": "2026-11-21",
+          "label": "Canadian Cyber Centre advisory"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "UK NCSC: 'familiar weaknesses, exploited faster'"
+        },
+        {
+          "date": "2026-11-25",
+          "label": "Microsoft names six actors using ARTEX"
+        },
+        {
+          "date": "2026-11-30",
+          "label": "CISA alert; Canada OCIO statement; Chunghwa 6-K"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Canada confirms compromise, including NEXCOL"
+        }
+      ],
+      "strategicRead": [
+        {
+          "head": "Speed is the capability.",
+          "body": "Every agency stresses that the techniques are old. What changed is the time from target selection to privileged access: under three hours per the FBI and the Cyber Centre, minutes in Microsoft's example. Defenses built around detection and human triage over days lose to an attacker who finishes in an afternoon.",
+          "confidence": "High"
+        },
+        {
+          "head": "An export-permit database is a counterintelligence target.",
+          "body": "NEXCOL holds applications to export controlled goods: who wants to ship what technology, to which end users. Whoever holds that data has a map of an allied country's sensitive supply base. This is an assessment of the data's value, not a claim about who took it or why.",
+          "confidence": "Medium (value of the data) · Low (intent of any actor)"
+        },
+        {
+          "head": "Open-sourcing an offensive agent is a one-way door.",
+          "body": "Removing the repository did not remove the tool. More than 12,000 copies and a commercial successor mean defenders now face ARTEX the way they face Metasploit or Cobalt Strike: as a permanent part of the environment, used by states and criminals alike.",
+          "confidence": "High"
+        }
+      ],
+      "indicators": [
+        "A CSE or Cyber Centre technical product on the federal intrusion, or any government attribution",
+        "Whether other Five Eyes governments disclose compromises of their own systems linked to agentic frameworks",
+        "CISA KEV additions and emergency directives tied to agentic exploitation",
+        "Government (not vendor) attribution of ARTEX use to named states",
+        "Any legal action against the developer or the commercial seller"
+      ],
+      "debate": {
+        "intro": "The argument is over whether this is a new kind of threat or an old one at a new speed.",
+        "positions": [
+          {
+            "axis": "How new is it",
+            "position": "Same playbook, faster",
+            "heldBy": "UK NCSC; CISA; Canadian Cyber Centre",
+            "argument": "The weaknesses exploited are familiar: exposed devices, unpatched services, stolen credentials. Basic hygiene (exposure reduction, patching by risk, phishing-resistant MFA, segmentation) still works.",
+            "confidence": "High that this is their position"
+          },
+          {
+            "axis": "How new is it",
+            "position": "Speed changes the category",
+            "heldBy": "Inference from Microsoft and FBI timelines; Canada's Dec. 1 statements",
+            "argument": "When intrusion takes hours and patch cycles take weeks, 'familiar' weaknesses are effectively zero-days for most organizations. Hygiene advice is correct but describes a pace most governments cannot meet.",
+            "confidence": "Medium"
+          }
+        ],
+        "synthesis": "Both hold. The positions agree on the facts and differ on the remedy: the agencies' hygiene list is correct, but it assumes a patch pace most organizations do not meet. Agent frameworks lower the skill and time an intrusion needs, though agencies say they are not yet fully autonomous.",
+        "openQuestion": "If the same open-source framework is used by Salt Typhoon, North Korean units and criminal crews, does a shared tool make attribution harder, because tooling no longer separates actors, or easier, because noisy agents leave more forensic traces than hands-on operators? Google's GTIG expected stealth-focused state services to avoid such tools (ai-001); Microsoft's list suggests some have not, and the reason matters. A second question is about release. ARTEX was posted publicly, copied more than 12,000 times and is now sold commercially, much as Metasploit and Cobalt Strike became standard for both testers and attackers. Is there a workable line between publishing offensive tooling that helps defenders practice and publishing an agent that runs intrusions on its own, and who would draw it?"
+      },
+      "sources": [
+        {
+          "label": "FBI — FLASH-20261113-001, Threat Overview of ARTEX (Nov. 13, 2026, primary)",
+          "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+        },
+        {
+          "label": "Microsoft Threat Intelligence — What defenders need to know about ARTEX (Nov. 25, 2026, primary)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+        },
+        {
+          "label": "Canadian Centre for Cyber Security — AI-enabled tools advisory (Nov. 21, 2026, primary)",
+          "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks"
+        },
+        {
+          "label": "UK NCSC — Familiar weaknesses, exploited faster (Nov. 24, 2026, primary)",
+          "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+        },
+        {
+          "label": "CISA — Defending Against Malicious Use of Agentic Offensive Frameworks (Nov. 30, 2026, primary)",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        },
+        {
+          "label": "Treasury Board of Canada Secretariat — OCIO statement on cyber threat activity (Nov. 30, 2026, primary)",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+        },
+        {
+          "label": "CTV News — 125,000 files compromised in Global Affairs cyberattack (Dec. 1, 2026)",
+          "url": "https://www.ctvnews.ca/politics/article/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+        },
+        {
+          "label": "BNN Bloomberg / Canadian Press — 125,000 files compromised; 'a few' departments (Dec. 1, 2026)",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+        },
+        {
+          "label": "Global News — Carney and McGuinty on AI cyber attacks (Dec. 1, 2026)",
+          "url": "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/"
+        },
+        {
+          "label": "Chunghwa Telecom — Form 6-K (Nov. 30, 2026, primary)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1132924/000119312526480818/cht_6k_20261130.htm"
+        },
+        {
+          "label": "The Record — CISA responding to 'numerous' AI attacks",
+          "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+        }
+      ]
+    },
+    {
+      "id": "lat-001",
+      "draft": false,
+      "topic": "The Quantum Threat to Encryption",
+      "actor": "Anthropic (research); Cryptography Incident Review Group; BSI",
+      "country": "United States",
+      "type": "Research result",
+      "status": "Published, unreviewed (preprints with machine-checked proofs)",
+      "date": "2026-11-30",
+      "confidence": "High (no practical break of ML-KEM or ML-DSA) · Medium (technical scope; papers not yet peer-reviewed)",
+      "title": "An AI Finds a Quantum Attack on Structured Lattices. ML-KEM Still Stands.",
+      "bottomLine": "Anthropic published four lattice-cryptography papers on Nov. 30, found by an internal Claude model and formalized in the Lean proof checker. One gives a quantum algorithm that is quasi-polynomial in the ring degree for some Module-LWE problems, the family under ML-KEM and ML-DSA. Independent cryptographers call the cost 'galactic' and say it 'falls far short' of breaking the NIST standards. What the result shows is that AI is now producing publishable cryptanalysis, and the safety margin in post-quantum cryptography sits in parameter choices that were not chosen with this attack in mind. NIST said on Dec. 3 that it remains confident in its standards and will tighten its deprecation timeline; NSA told national security systems to accelerate migration.",
+      "requires": [
+        "What was published. Four papers and a Lean 4 formalization on GitHub (Apache 2.0). The repository says the results 'were discovered by an internal research Claude model' and the formalization 'was written by AI models.' Paper 1 is 'Galactic quasi-polynomial quantum algorithms for integral and module lattices.' The other three are reductions between lattice problems; per the authors and reviewers they favor unstructured lattices.",
+        "The claim, precisely. For module lattices of polylogarithmic rank over power-of-two cyclotomic rings, the formal theorem gives running time 2^(c · rank^8 · (log2 n)^2), for large ring degree n. That is quasi-polynomial in n but grows exponentially in a power of the module rank. ML-KEM fixes n = 256 and uses rank 2, 3 or 4. The papers state the algorithms are 'not practical for the parameter sets of ML-KEM and ML-DSA.' Commenting on Scott Aaronson's blog, Noah Stephens-Davidowitz noted that one step alone, at ML-KEM-512's lattice dimension, already costs about 2^400 operations. The result is a quantum algorithm; no classical version is claimed.",
+        "Independent read. Anthropic shared the results with members of the Cryptography Incident Review Group (CIRG), a group of academic and industry cryptographers, on Nov. 16. CIRG's Nov. 30 statement: the attack 'requires vastly more computation than the best previously known attacks,' its scale is 'galactic,' and it 'falls far short of compromising the current NIST standards.' It may be improved. CIRG recommends continuing the migration, choosing the highest available security level, hybrid and crypto-agile designs, more diverse standards, and disclosure by AI labs of cryptanalysis attempts. Cloudflare (Dec. 1) says the attack would need billions of logical qubits and that it will not change course.",
+        "What governments have said. NIST said on Dec. 3 that it 'has assessed the recent research results reported by Anthropic and remains confident' in its post-quantum standards; it changed no parameters and said it will 'soon release a revised and more aggressive deprecation timeline' for quantum-vulnerable algorithms. A day earlier NSA told national security system owners, operators and vendors to 'immediately accelerate' the move to PQC, citing 'Frontier SI companies' that disclosed 'recent discoveries that impact the security of some cryptographic systems'; it set no new deadlines and named no company. A joint ONCD/NSA/CISA statement the same day said recent advances 'do not present an immediate and widespread threat.' The UK NCSC (Dec. 2) and Germany's BSI (Dec. 3) urged faster migration without new dates; BSI said existing timelines 'may need to be considerably shortened' if AI capabilities advance further. Tying the NSA statement specifically to these papers is press inference; only NIST names Anthropic. (An earlier Quantum Zeitgeist headline, 'NIST says,' misattributed CIRG's statement.) CNSA 2.0 already requires ML-KEM-1024 and ML-DSA-87, the highest levels, for national security systems, but it steers those systems away from the hybrid designs CIRG recommends (pqc-001).",
+        "Context: a crowded month. OpenAI posted an unrefereed preprint claiming to refute the Exponential Time Hypothesis (Oct. 26); outside reviewers have not certified it. A USTC preprint (IACR ePrint 2026/2386, Oct. 2026) claims a classical subexponential algorithm for Kyber/Dilithium-style families as n grows, while saying concrete security of the specified parameters is not reduced. On Nov. 28 an unsourced X post claimed that an AI lab had cracked RSA-2048; Germany's BSI told Reuters it is reviewing the claim 'intensively.' No lab has made that claim and no factors have been shown."
+      ],
+      "keyDates": [
+        {
+          "date": "2026-10-26",
+          "label": "OpenAI ETH preprint (unrefereed)"
+        },
+        {
+          "date": "2026-11-16",
+          "label": "Anthropic shares lattice results with CIRG members"
+        },
+        {
+          "date": "2026-11-28",
+          "label": "RSA-2048 rumor on X; BSI review follows"
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Papers published; CIRG statement"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Cloudflare: post-quantum cryptography 'is still safe'"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "NSA: 'immediately accelerate' PQC; ONCD/NSA/CISA joint statement"
+        },
+        {
+          "date": "2026-12-03",
+          "label": "NIST: 'remains confident'; faster deprecation timeline coming"
+        }
+      ],
+      "strategicRead": [
+        {
+          "head": "The margin is in the parameters.",
+          "body": "The attack gets cheaper as ring degree grows and more expensive as rank grows. ML-KEM chose a small ring and scales security by rank, which is the expensive direction for this attack. That is good design, but it was not chosen with this algorithm in mind, and CIRG warns it may improve.",
+          "confidence": "Medium"
+        },
+        {
+          "head": "Both NIST primary standards rest on one family.",
+          "body": "ML-KEM and ML-DSA are both structured-lattice schemes. NIST's backups are in different families: HQC (code-based, selected March 2025) for key establishment and SLH-DSA (hash-based, FIPS 205) for signatures. The alternatives carry their own uncertainty: in October the BSI withdrew Classic McEliece, another code-based scheme, from new designs after cryptanalytic progress (p21). Pressure on structured lattices still raises the value of those alternatives and of crypto-agility, the ability to swap algorithms without rebuilding systems.",
+          "confidence": "High"
+        },
+        {
+          "head": "Cryptanalysis is now an AI output, and disclosure norms do not exist yet.",
+          "body": "This result was found by a model, shared privately two weeks before publication, and reviewed by an informal group. The next result may come from a lab, or a state, that does not share it. CIRG's call for labs to disclose cryptanalysis attempts is the first public attempt at a norm.",
+          "confidence": "Medium"
+        }
+      ],
+      "indicators": [
+        "Peer review of Paper 1 and any improvement that lowers the cost at n = 256",
+        "NIST's revised, 'more aggressive' deprecation timeline, which would replace the draft IR 8547 dates",
+        "BSI's conclusion on the RSA-2048 rumor",
+        "Further AI-lab cryptanalysis disclosures, and whether they go through CIRG or a government channel",
+        "Movement toward HQC and SLH-DSA in government profiles"
+      ],
+      "debate": {
+        "intro": "Nobody serious claims a break. The argument is over what the result should change.",
+        "positions": [
+          {
+            "axis": "What should change",
+            "position": "Nothing operational; keep migrating",
+            "heldBy": "CIRG; Cloudflare; Scott Aaronson; NIST (Dec. 3)",
+            "argument": "The attack is galactic at real parameters. Delaying migration leaves data exposed to harvest-now, decrypt-later collection with RSA and ECC, which are known to fall to a quantum computer.",
+            "confidence": "High that this is their position"
+          },
+          {
+            "axis": "What should change",
+            "position": "Hedge the lattice bet now",
+            "heldBy": "Anthropic (lowered 'long-term confidence' in structured lattices); CIRG's diversity recommendation",
+            "argument": "A new line of attack exists where none was known. Use the highest security levels, deploy hybrids across families, and fund alternatives before an improvement arrives rather than after.",
+            "confidence": "Medium"
+          }
+        ],
+        "synthesis": "The two positions agree on the action: migrate, at the highest level, with agility. They differ on how much to spend now on alternatives that may never be needed.",
+        "openQuestion": "If an AI model can produce new cryptanalysis in weeks, who should see it first: the lab's chosen reviewers, the standards body, or the intelligence agencies that both defend and attack cryptography? Is private disclosure to an informal group a responsible norm or a gap a state lab would never respect? And if the world standardizes on one mathematical family, is that efficiency or a single point of failure that an adversary only needs to crack once?"
+      },
+      "sources": [
+        {
+          "label": "Anthropic — formal-math/lattices repository README (Nov. 30, 2026, primary)",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+        },
+        {
+          "label": "CIRG — Initial Assessment of Anthropic's Findings on Lattice Cryptography (Nov. 30, 2026)",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "label": "Cloudflare — PQ is still safe (Dec. 1, 2026)",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+        },
+        {
+          "label": "NIST — Statement on implications of recent research for cryptographic security (Dec. 3, 2026, primary)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        },
+        {
+          "label": "NSA — Advises immediate transition to post-quantum cryptography (Dec. 2, 2026, primary)",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "label": "BSI — Press release on the move to quantum-safe cryptography (Dec. 3, 2026, primary, German)",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html"
+        },
+        {
+          "label": "Scott Aaronson — Now It Can Be Told (Nov. 30, 2026)",
+          "url": "https://scottaaronson.blog/?p=10405"
+        },
+        {
+          "label": "MIT Technology Review — the result is 'kind of fine, actually' (Dec. 1, 2026)",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        },
+        {
+          "label": "IACR ePrint 2026/2386 — USTC subexponential lattice preprint",
+          "url": "https://eprint.iacr.org/2026/2386"
+        },
+        {
+          "label": "Security Affairs — BSI reviews unproven RSA-2048 claim (Nov. 30, 2026)",
+          "url": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html"
+        },
+        {
+          "label": "NIST — HQC selected for standardization (Mar. 2025)",
+          "url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+        }
+      ]
+    },
+    {
+      "id": "pqc-002",
+      "draft": false,
+      "topic": "The Quantum Threat to Encryption",
+      "actor": "European Commission; allied regulators and cyber agencies",
+      "country": "European Union",
+      "type": "Legislative proposal and allied guidance",
+      "status": "Proposed (EU); guidance and roadmaps (allies)",
+      "date": "2026-11-25",
+      "confidence": "High (Commission FAQ, BoE, Canada, BSI primaries) · Medium (Spain and South Korea via secondary sources; Quantum Act legal text not yet read)",
+      "title": "Europe Writes Post-Quantum Cryptography Into Procurement Law",
+      "bottomLine": "The European Commission's proposed Quantum Act (Nov. 25) would require post-quantum cryptography in certain public digital procurement by administrations covered by the NIS2 directive. It would make PQC a legal buying rule across the EU rather than guidance. It sets no retrofit deadline and no budget, and it is still a proposal. Since mid-October (Germany on Oct. 12), the UK, Germany, Spain and South Korea also published dates or practices. The allied migration is converging on 2030–2031 for high-risk systems and 2035 for the rest.",
+      "requires": [
+        "EU Quantum Act (proposed Nov. 25, 2026). Per the Commission FAQ: PQC applies to 'certain digital procurements by public administrations to which NIS2 applies,' for procurement procedures initiated six months after the regulation enters into force. Where no suitable PQC product exists, buyers need a documented migration plan. Technical details are left to implementing acts. Separately, procurement of quantum technologies would be limited to 'Union-controlled entities'; the FAQ says this is not a blanket EU-manufacturing requirement. No fixed budget is allocated; funding would come from existing EU programmes and national and private money, with new lines expected in the 2028–2034 EU budget. The proposal lays groundwork for a Sovereign Tech Equity Fund of unstated size. Parliament and Council must still agree it.",
+        "United States (reference point). Under CNSA 2.0, new national security system acquisitions must be compliant from Jan. 1, 2027 (see pqc-001). On Dec. 2 NSA told national security system owners and vendors to 'immediately accelerate' PQC without new deadlines, and on Dec. 3 NIST said it will soon publish a 'more aggressive' deprecation timeline for quantum-vulnerable algorithms.",
+        "United Kingdom. The PRA, FCA and Bank of England published 'effective practices' on quantum cyber risk (Nov. 19): board-approved migration plans with milestones, a cryptographic inventory including third parties, harvest-now-decrypt-later prioritization, crypto-agility, hybrid as an interim step. Explicitly non-binding; it notes 'no CRQCs are known to exist.' On Dec. 2 the NCSC said the U.S. advisory 'reinforces' its own timelines, with highest-priority migration by Jan. 1, 2031, and a 'measured approach' for most users.",
+        "Germany. BMI, the digital ministry and BSI issued joint guidance implementing the EU PQC roadmap (Oct. 12): high-risk systems migrated by end-2030 at the latest, migration largely complete by 2035, crypto-agility described as particularly important. On Dec. 3 BSI said deployed cryptography faces no 'immediate and large-scale threat' but that timelines 'may need to be considerably shortened' if AI capabilities advance further.",
+        "Spain. The CCN's PQC roadmap (Nov. 2026): inventories, governance and pilots by May 31, 2027; high-risk systems by Dec. 31, 2030; medium-risk by Dec. 31, 2035; low-risk where feasible. Not binding by itself.",
+        "Canada. The Cyber Centre's roadmap ITSM.40.001 (June 2025): high-priority systems migrated by end-2031, all remaining systems by end-2035.",
+        "South Korea. NIS and the National Security Research Institute released draft standards and a transition guide (Nov. 16) that move the deadline for critical systems from 2035 to 2031; final versions are due in the first half of 2027."
+      ],
+      "keyDates": [
+        {
+          "date": "2026-10-12",
+          "label": "Germany: joint PQC guideline (2030/2035)"
+        },
+        {
+          "date": "2026-11-16",
+          "label": "South Korea: draft moves critical-system deadline to 2031"
+        },
+        {
+          "date": "2026-11-19",
+          "label": "UK: PRA/FCA/BoE effective practices"
+        },
+        {
+          "date": "2026-11-25",
+          "label": "EU Quantum Act proposed"
+        },
+        {
+          "date": "2027-01-01",
+          "label": "CNSA 2.0: new NSS acquisitions compliant"
+        },
+        {
+          "date": "2027-05-31",
+          "label": "Spain: inventories and plans due"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "NSA: accelerate PQC; UK NCSC reaffirms 2031"
+        },
+        {
+          "date": "2026-12-03",
+          "label": "NIST: faster deprecation timeline coming; BSI statement"
+        }
+      ],
+      "strategicRead": [
+        {
+          "head": "Procurement is the lever that works.",
+          "body": "Guidance asks organizations to migrate. A buying rule changes what vendors build, because the public sector stops accepting anything else. The EU is borrowing the acquisition gate from CNSA 2.0, but without CNSA 2.0's later deadlines for systems already deployed.",
+          "confidence": "Medium"
+        },
+        {
+          "head": "New purchases only leaves the long tail.",
+          "body": "The proposal covers new procurement, not systems already installed. Data protected by today's installed base remains exposed to harvest-now, decrypt-later collection until those systems are replaced, which national roadmaps put at 2030–2035.",
+          "confidence": "High"
+        },
+        {
+          "head": "Sovereignty is written in.",
+          "body": "The 'Union-controlled entities' clause for quantum-technology procurement is industrial policy inside a security law. It may limit U.S. and Israeli quantum firms' access to European public buyers, depending on how 'Union-controlled' is defined in the legal text.",
+          "confidence": "Low until the legal text is read"
+        }
+      ],
+      "indicators": [
+        "NIST's revised deprecation timeline: whether U.S. dates move earlier than the allied 2030–2035 cluster",
+        "The legal text's definition of 'Union-controlled' and the exact PQC article wording",
+        "Parliament and Council positions, and any added retrofit deadline",
+        "Implementing acts naming algorithms (ML-KEM, hybrids, national schemes)",
+        "Whether the UK turns its effective practices into requirements after consultation CP17/26 (closes Feb. 26, 2027)",
+        "South Korea's final 2031 standard (H1 2027)"
+      ],
+      "debate": {
+        "intro": "The dates are converging. The argument is over whether law or guidance gets organizations there.",
+        "positions": [
+          {
+            "axis": "Mandate or guidance",
+            "position": "Mandate through procurement",
+            "heldBy": "European Commission (proposal); NSA (CNSA 2.0 model)",
+            "argument": "Voluntary migration stalls because it costs money and shows no immediate benefit. A buying rule creates the market and the deadline at once.",
+            "confidence": "High that this is their position"
+          },
+          {
+            "axis": "Mandate or guidance",
+            "position": "Principles and supervision",
+            "heldBy": "UK financial regulators (current approach)",
+            "argument": "Organizations differ too much for one date. Supervisors should require plans, inventories and board accountability, and let institutions sequence the work.",
+            "confidence": "High that this is their position"
+          }
+        ],
+        "synthesis": "The approaches can combine: procurement rules for the public sector, supervised plans for regulated industry. The risk is the gap between them, in firms and systems covered by neither.",
+        "openQuestion": "Allied dates are converging, but are allied definitions? NSA requires ML-KEM-1024 and steers national security systems away from hybrid schemes (pqc-001), while Germany's BSI recommends hybrids (p21), CIRG now recommends them after the lattice result (lat-001), and the common web hybrid uses ML-KEM-768, which does not meet CNSA 2.0. A European buyer under the Quantum Act and a U.S. program office under CNSSP 15 could both meet their deadlines without sharing a mode. One view is that this is healthy diversity, because allies who hedge differently are less likely to fail together. Another is that coalition links need one answer, and divergence now means a second migration later. The 'Union-controlled' clause raises the same question for suppliers: does a separate European quantum market add resilience or split allied buyers? And should procurement law name algorithms at all, or only require the ability to change them?"
+      },
+      "sources": [
+        {
+          "label": "European Commission — Quantum Act explained (FAQ, Nov. 25, 2026, primary)",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/quantum-act-explained"
+        },
+        {
+          "label": "European Commission — Quantum Act and Sovereign Tech Equity Fund (Nov. 25, 2026, primary)",
+          "url": "https://commission.europa.eu/news-and-media/news/europes-quantum-leap-strengthening-industrial-capacity-and-security-new-quantum-technologies-2026-11-25_en"
+        },
+        {
+          "label": "Bank of England — Effective practices: quantum computing (Nov. 19, 2026, primary)",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing"
+        },
+        {
+          "label": "BSI — Joint PQC guideline press release (Oct. 12, 2026, primary)",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261012_Leitlinie-PQC.html"
+        },
+        {
+          "label": "CCN (Spain) — PQC transition roadmap (Nov. 2026, primary)",
+          "url": "https://www.ccn.cni.es/index.php/es/docman/documentos-publicos/boletines-pytec/531-hoja-de-ruta-de-la-transicion-a-criptografia-postcuantica-en-espana/file"
+        },
+        {
+          "label": "Canadian Centre for Cyber Security — PQC migration roadmap ITSM.40.001 (primary)",
+          "url": "https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001"
+        },
+        {
+          "label": "eWeek — South Korea moves PQC deadline to 2031 (Nov. 2026)",
+          "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/"
+        },
+        {
+          "label": "UK NCSC — Urgent action on migration to post-quantum cryptography (Dec. 2, 2026, primary)",
+          "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+        },
+        {
+          "label": "NIST — Statement on recent research and cryptographic security (Dec. 3, 2026, primary)",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        }
+      ]
+    },
+    {
+      "id": "prov-001",
+      "draft": false,
+      "topic": "Covert Channels & Provenance",
+      "actor": "European Union (AI Act)",
+      "country": "European Union",
+      "type": "Regulation in force",
+      "status": "Applies to existing systems from Dec. 2, 2026",
+      "date": "2026-12-02",
+      "confidence": "High (legal text) · Medium (how compliance will be enforced)",
+      "title": "Provenance Becomes Law: The EU's AI Marking Rule Takes Effect",
+      "bottomLine": "From Dec. 2, 2026, generative AI systems on the EU market must, with limited exceptions, mark their output in a machine-readable form that shows it was artificially generated. That turns watermarking and content credentials from voluntary industry practice into a legal duty across 27 countries. It binds law-abiding providers, not adversaries running their own models. Its national-security value is less in catching fakes than in making authentic and labeled content easier to verify.",
+      "requires": [
+        "The rule. Article 50(2) of the AI Act requires providers of AI systems that generate synthetic audio, image, video or text to ensure outputs are 'marked in a machine-readable format and detectable as artificially generated or manipulated,' using solutions that are effective, interoperable, robust and reliable as far as technically feasible.",
+        "The date. The 2026 'Digital Omnibus' amendment, Regulation (EU) 2026/1744 (published in the Official Journal July 24, 2026), inserted Article 111(4): providers of systems 'placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026.' New systems have been covered since Aug. 2, 2026.",
+        "Same date: two new Article 5 prohibitions apply (Article 113 as amended by 2026/1744), covering non-consensual intimate synthetic imagery and synthetic child sexual abuse material.",
+        "How it is meant to be met. Recital 133 of the AI Act lists candidate techniques: watermarks, metadata identification, cryptographic methods for proving provenance and authenticity, logging and fingerprints. C2PA Content Credentials (signed metadata) and Google's SynthID (an embedded watermark) are the best-known implementations. The Commission's Article 50 guidelines are non-binding, and a voluntary Code of Practice on transparency of AI-generated content adds detail. Fines for Article 50 breaches reach €15 million or 3% of worldwide turnover."
+      ],
+      "keyDates": [
+        {
+          "date": "2026-07-24",
+          "label": "Regulation (EU) 2026/1744 published"
+        },
+        {
+          "date": "2026-08-02",
+          "label": "Article 50 applies to new systems"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "Grace period ends for systems already on the market"
+        }
+      ],
+      "strategicRead": [
+        {
+          "head": "It binds the compliant, not the adversary.",
+          "body": "A state influence operation using an open-weight model run on its own servers is not a provider placing a system on the EU market. The rule will mark content from mainstream tools. It does not mark what the most capable adversaries generate.",
+          "confidence": "High"
+        },
+        {
+          "head": "Marks can be removed; signatures can prove.",
+          "body": "Metadata is stripped by a screenshot or a re-upload, and research has repeatedly shown that invisible watermarks can be weakened or removed. A cryptographic signature on authentic content (a camera, a newsroom, a government agency) cannot be forged without the key. The durable value is proving what is real, not detecting every fake.",
+          "confidence": "Medium"
+        },
+        {
+          "head": "Absence of a mark becomes a signal.",
+          "body": "Once mainstream tools mark by default, unmarked synthetic content is more likely to come from a deliberate actor. That helps analysts triage, but it also invites adversaries to forge marks on authentic content to discredit it.",
+          "confidence": "Medium"
+        }
+      ],
+      "indicators": [
+        "First enforcement actions by national market-surveillance authorities",
+        "Adoption of C2PA Content Credentials by major platforms, camera makers and governments",
+        "Published removal or forgery attacks against the watermarking schemes used for compliance",
+        "Whether the U.S. adopts a comparable federal requirement, or only agency-level guidance"
+      ],
+      "debate": {
+        "intro": "The argument is over whether marking synthetic content can work at all against a capable adversary.",
+        "positions": [
+          {
+            "axis": "Does marking help security",
+            "position": "Yes, as infrastructure",
+            "heldBy": "European Commission; C2PA members",
+            "argument": "A common, machine-readable standard lets platforms and analysts sort content at scale. It raises the cost of casual deception and creates a baseline for authentic media.",
+            "confidence": "High that this is their position"
+          },
+          {
+            "axis": "Does marking help security",
+            "position": "Mostly theater against states",
+            "heldBy": "Security researchers who have demonstrated watermark removal",
+            "argument": "Marks are easy to strip and absent from adversary models. A false sense of security may be worse than none, especially if unmarked content is assumed to be authentic.",
+            "confidence": "Medium"
+          }
+        ],
+        "synthesis": "Marking synthetic content is weak alone. Signing authentic content is strong but needs adoption. The rule pushes the first; the second is the part with security value.",
+        "openQuestion": "If provenance becomes the test of authenticity, who gains? Governments, newsrooms and camera makers can sign at the source; a civilian filming a strike, a whistleblower or a leaked document cannot, or will not. One view is that signing raises the floor for everyone: official material becomes harder to fake, and unsigned material is judged on other evidence, as it is now. Another is that signed records shift credibility toward institutions that hold keys, so the unsigned footage open-source analysts rely on is discounted by default, and an adversary need only strip or forge a mark to cast doubt on something true. Should governments sign their own public statements before a convincing fake forces the issue, and if they do, what standard should apply to material they did not produce?"
+      },
+      "sources": [
+        {
+          "label": "EUR-Lex — Regulation (EU) 2026/1744, Digital Omnibus on AI (OJ July 24, 2026, primary)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744"
+        },
+        {
+          "label": "EUR-Lex — Regulation (EU) 2024/1689, AI Act (primary)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        },
+        {
+          "label": "ActuIA — AI Act obligations and delays under omnibus 2026/1744 (Oct. 6, 2026)",
+          "url": "https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/"
+        },
+        {
+          "label": "CASRAI — Dec. 2 Article 50 marking deadline (Dec. 2, 2026)",
+          "url": "https://casrai.org/news/eu-ai-act-december-2-article-50-synthetic-content-marking-deadline-2026"
+        },
+        {
+          "label": "C2PA — Content Credentials technical specification",
+          "url": "https://c2pa.org/specifications/"
+        },
+        {
+          "label": "Google DeepMind — SynthID",
+          "url": "https://deepmind.google/technologies/synthid/"
         }
       ]
     }

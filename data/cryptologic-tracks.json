@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-04",
   "note": "Defines Cryptologic Watch tracks and maps entry ids in cryptologic.json to tracks. A track's freshness is the most recent date or updated value among its entries. A track's foundations may be a list; items with sections render as explainer cards. Items marked draft show only on localhost.",
   "staleDays": 21,
   "tracks": [
@@ -162,7 +162,9 @@
       ],
       "entryIds": [
         "pqc-001",
-        "ver-001"
+        "ver-001",
+        "lat-001",
+        "pqc-002"
       ],
       "closingQuestion": "What data captured today will still matter in 2040, and who decides?"
     },
@@ -613,10 +615,53 @@
       "n": 5,
       "name": "Infrastructure Pre-Positioning",
       "angle": "U.S. government advisories describe Volt Typhoon as positioning for disruption in a future crisis, not espionage. Scope limited to published CISA and FBI reporting.",
-      "foundations": {
-        "title": "Espionage vs. pre-positioning",
-        "status": "Planned"
-      },
+      "foundations": [
+        {
+          "id": "fd-prepos",
+          "title": "Espionage vs. pre-positioning, in CISA's own words",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "Espionage steals information now. Pre-positioning plants access now to cause disruption later. U.S. agencies concluded in February 2024 that Volt Typhoon's intrusions into U.S. infrastructure were the second kind. The difference changes what defenders look for and what deterrence can do.",
+          "confidence": "High on what the advisories say · Medium on intent, which agencies assess from behavior",
+          "sections": [
+            {
+              "head": "Two different goals",
+              "body": "Espionage intrusions aim to collect: email, designs, negotiating positions. They reward stealth but end when the data leaves. Pre-positioning aims to hold access to systems that run physical services, such as power, water, pipelines and ports, so that the access can be used to disrupt them in a future crisis. Nothing needs to be stolen for the operation to succeed."
+            },
+            {
+              "head": "What CISA actually said",
+              "body": "Joint advisory AA24-038A (Feb. 7, 2024), issued by CISA, NSA and FBI with other U.S. agencies and Five Eyes partners, assessed that PRC state-sponsored actors were 'seeking to pre-position themselves on IT networks for disruptive or destructive cyberattacks against U.S. critical infrastructure in the event of a major crisis or conflict with the United States.' The agencies said the targeting and behavior were not consistent with traditional espionage, and that the actors had kept access to some victims for at least five years. Sectors named include communications, energy, transportation systems, and water and wastewater."
+            },
+            {
+              "head": "How you tell them apart",
+              "body": "Agencies infer intent from behavior. Signals of pre-positioning in the advisory: victims whose value lies in the services they provide rather than their data, including some smaller organizations with limited cyber defenses; movement from IT networks toward operational technology that controls physical processes; collection of network diagrams and control-system documentation rather than business data; and long, quiet persistence with little data taken."
+            },
+            {
+              "head": "Why it is hard to find",
+              "body": "Volt Typhoon relied on 'living off the land': using administrators' own tools and valid stolen credentials instead of malware, and routing traffic through compromised home and small-office routers. To a monitoring system the activity looks like routine IT work. Detection depends on knowing what normal looks like on a given network, which many small operators do not."
+            },
+            {
+              "head": "Why it matters strategically",
+              "body": "Espionage is tolerated as a fact of statecraft; few governments retaliate for it. Pre-positioning is different, because the target is the other side's ability to mobilize and supply in a crisis. It works as signaling and as an option, even if never used. Deterrence by punishment is awkward when nothing has happened yet; most of the response is deterrence by denial: finding and removing the access."
+            },
+            {
+              "head": "What Evintir tracks here",
+              "body": "Scope is limited to published government reporting from CISA, FBI, NSA and allied agencies. Commercial threat-intelligence claims are noted only as attributed. See pre-001 for a non-PRC case: France's attribution of cold-room sabotage to an IRGC unit."
+            }
+          ],
+          "sources": [
+            {
+              "label": "CISA et al. — AA24-038A, PRC State-Sponsored Actors Compromise and Maintain Persistent Access (Feb. 7, 2024)",
+              "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+            },
+            {
+              "label": "CISA et al. — AA23-144A, PRC state-sponsored actor living off the land (May 24, 2023)",
+              "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-144a"
+            }
+          ]
+        }
+      ],
       "entryIds": [
         "pre-001"
       ],
@@ -627,10 +672,65 @@
       "n": 6,
       "name": "Undersea Cables & the Seabed",
       "angle": "Nearly all intercontinental data moves on cables. Damage is frequent; attribution is slow and often contested.",
-      "foundations": {
-        "title": "How the cable network works and fails",
-        "status": "Planned"
-      },
+      "foundations": [
+        {
+          "id": "fd-cable-faults",
+          "title": "Shunt fault, cut, or sabotage: what a cable outage notice tells you",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "Most subsea cable failures are accidents, mostly from fishing gear and anchors. An outage notice tells you what failed, not why. Attribution needs evidence from outside the cable: ship tracks, seabed marks, a seized vessel, a court record.",
+          "confidence": "High on how cables fail · Medium on global fault statistics, which industry bodies estimate",
+          "sections": [
+            {
+              "head": "What a cable is",
+              "body": "A modern subsea cable is a bundle of hair-thin glass fibers in a protective jacket, with a copper conductor that carries electrical power to amplifiers (repeaters) spaced along the seabed. Near shore it is armored and often buried; in deep water it is about the width of a garden hose and lies on the bottom."
+            },
+            {
+              "head": "Three kinds of failure",
+              "body": "A fiber break cuts the light path: traffic on that cable stops and must reroute. A shunt fault is damage to the insulation that lets the power current leak into seawater; operators can sometimes keep the cable running by changing how it is powered, but it needs repair. A repeater or equipment failure has internal causes. Notices from regulators usually say which of these occurred, for example Pakistan's description of the December 2026 PEACE outage as a shunt fault."
+            },
+            {
+              "head": "What usually causes them",
+              "body": "The International Cable Protection Committee says the large majority of faults come from accidental human activity, chiefly fishing and ship anchors, with natural hazards such as earthquakes and underwater landslides next. Taiwan's digital ministry reached the same conclusion for its coastal cables in April 2026: anchor strikes were the leading cause and most incidents were accidental. An earthquake off Taiwan in December 2025 damaged about ten international cables at once."
+            },
+            {
+              "head": "What a notice does not tell you",
+              "body": "A notice reports location, type and repair timing. It does not report intent. 'Fault' is a technical word, not a judgment that the cause was innocent, and 'cut' does not mean deliberate."
+            },
+            {
+              "head": "How attribution actually happens",
+              "body": "Evidence comes from outside the cable: AIS ship-tracking data showing a vessel slowing or zigzagging over the cable at the time of failure; seabed surveys showing a long anchor-drag scar; a ship found with a missing or damaged anchor; and, rarely, a prosecution. Taiwan convicted the captain of the Hong Tai 58 in 2025 for damaging the Taiwan–Penghu No. 3 cable. Finland prosecuted the Fitburg crew (see seab-001). Courts have so far judged conduct, not state direction."
+            },
+            {
+              "head": "Why the line is hard to draw",
+              "body": "Dragging an anchor is deniable by design. A state that wanted to cut a cable without owning it would use a commercial ship and a plausible accident. That is why governments now focus on repair capacity, redundancy and laws that punish damage regardless of intent."
+            }
+          ],
+          "sources": [
+            {
+              "label": "International Cable Protection Committee — About submarine cables",
+              "url": "https://www.iscpc.org/about-submarine-cables/"
+            },
+            {
+              "label": "TeleGeography — Submarine cable FAQs",
+              "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+            },
+            {
+              "label": "Dawn — PEACE cable shunt fault (Dec. 2, 2026)",
+              "url": "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta"
+            },
+            {
+              "label": "SubTel Forum — Taiwan cable damage assessment (Apr. 2026)",
+              "url": "https://subtelforum.com/taiwan-pushes-subsea-cable-reinforcement-for-resilience/"
+            },
+            {
+              "label": "Maritime Executive — Hong Tai 58 captain ordered to pay damages (Apr. 1, 2026)",
+              "url": "https://maritime-executive.com/article/taiwan-orders-jailed-chinese-captain-to-pay-560-000-for-damages-to-cable"
+            }
+          ]
+        }
+      ],
       "entryIds": [
         "seab-001"
       ],
@@ -641,11 +741,60 @@
       "n": 7,
       "name": "Covert Channels & Provenance",
       "angle": "Steganography hides that a message exists. Generative AI shifts the contest toward proving where content came from.",
-      "foundations": {
-        "title": "Steganography and covert channels",
-        "status": "Planned"
-      },
-      "entryIds": [],
+      "foundations": [
+        {
+          "id": "fd-provenance",
+          "title": "Hiding vs. proving: steganography, watermarks, and C2PA",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "Steganography hides that a message exists. Watermarks and signed provenance records try to prove where content came from. Generative AI has moved the contest from hiding to proving, and EU law now requires AI output to carry a machine-readable mark.",
+          "confidence": "High",
+          "sections": [
+            {
+              "head": "Steganography: hiding the message",
+              "body": "Encryption hides what a message says; steganography hides that it exists. Classic methods change the least important bits of an image's pixels, which the eye cannot see. Malware uses the same idea to smuggle commands or stolen data inside images and ordinary-looking web traffic. MITRE ATT&CK lists it as a standard technique (T1027.003)."
+            },
+            {
+              "head": "Watermarks: a mark inside the content",
+              "body": "A watermark is a signal embedded in the content itself, designed to survive copying, compression and small edits. AI watermarks such as Google's SynthID are added at generation time and read by a detector. Their weakness is that a determined adversary can often weaken or remove them, and models run privately need not add them at all."
+            },
+            {
+              "head": "Metadata and C2PA: a record attached to the file",
+              "body": "C2PA Content Credentials attach a record of origin and edits to a file and sign it cryptographically. If the content changes, the signature no longer matches. The record can be stripped, for instance by a screenshot, but it cannot be forged without the signing key. That makes it strongest for proving authentic content, from a camera or a newsroom, is what it claims to be."
+            },
+            {
+              "head": "What the EU now requires",
+              "body": "From Dec. 2, 2026, providers of generative AI systems on the EU market must mark output in a machine-readable format detectable as artificial (AI Act Article 50(2)). The law does not mandate a single technique; recital 133 lists watermarks, metadata, cryptographic methods, logging and fingerprints. See prov-001."
+            },
+            {
+              "head": "Why it matters for intelligence",
+              "body": "Analysts need to know whether a video of a strike, a leaked document or an official statement is real. Detection of fakes is an arms race the detector tends to lose. Provenance flips the question: instead of proving a fake is fake, prove the real thing is real, by signing it at the source."
+            }
+          ],
+          "sources": [
+            {
+              "label": "MITRE ATT&CK — T1027.003 Steganography",
+              "url": "https://attack.mitre.org/techniques/T1027/003/"
+            },
+            {
+              "label": "C2PA — Specifications",
+              "url": "https://c2pa.org/specifications/"
+            },
+            {
+              "label": "Google DeepMind — SynthID",
+              "url": "https://deepmind.google/technologies/synthid/"
+            },
+            {
+              "label": "EUR-Lex — Regulation (EU) 2026/1744",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R1744"
+            }
+          ]
+        }
+      ],
+      "entryIds": [
+        "prov-001"
+      ],
       "closingQuestion": "In the long run, does provenance or detection win?"
     },
     {
@@ -653,10 +802,53 @@
       "n": 8,
       "name": "Defense-Tech Startup Radar",
       "angle": "Firms are profiled only with a public DoD, DIU, or SBIR link. Capability claims are attributed, not repeated.",
-      "foundations": {
-        "title": "How to read a defense-tech contract announcement",
-        "status": "Planned"
-      },
+      "foundations": [
+        {
+          "id": "fd-dod-buys",
+          "title": "How the Pentagon buys from startups: SBIR, DIU, and OTAs",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "Startups usually enter defense through small research awards, then prototype agreements, then, rarely, production. Reading an announcement means asking which stage it is, whether the dollar figure is obligated or a ceiling, and who the real customer is.",
+          "confidence": "High on how the pathways work",
+          "sections": [
+            {
+              "head": "SBIR: the front door",
+              "body": "The Small Business Innovation Research program funds small firms in phases. Phase I tests feasibility. Phase II builds and demonstrates a prototype. Phase III is commercialization paid for with non-SBIR money; a firm that completed earlier phases can receive Phase III work without a new competition. Many quantum and PQC startups' first defense money is a Phase I."
+            },
+            {
+              "head": "DIU and commercial solutions openings",
+              "body": "The Defense Innovation Unit posts problems rather than detailed specifications and asks companies to propose existing commercial technology. It uses a short process, a commercial solutions opening, to pick vendors, often in months."
+            },
+            {
+              "head": "Other transaction authority",
+              "body": "Prototype projects are often awarded as 'other transactions' under 10 U.S.C. 4022, outside the standard Federal Acquisition Regulation. If the prototype succeeds and was competitively awarded, the law allows a follow-on production contract without a new competition. That is how a small prototype can become a large program."
+            },
+            {
+              "head": "How to read an announcement",
+              "body": "Check four things. Stage: research, prototype or production? Money: obligated funds, or a ceiling across many possible orders (an IDIQ ceiling is a maximum, not a payment; see st-001)? Customer: a lab, DIU, or a program office with a production budget? Source: the government's own record, or only the company's press release?"
+            },
+            {
+              "head": "Why it matters",
+              "body": "Most startups never cross from prototype to production, a gap often called the valley of death. A firm with a production contract from a program office is in a different category from one with a Phase I award, even when both announce a 'contract with the U.S. Air Force.'"
+            }
+          ],
+          "sources": [
+            {
+              "label": "15 U.S.C. 638 — SBIR program, Phase I, II and III definitions",
+              "url": "https://www.law.cornell.edu/uscode/text/15/638"
+            },
+            {
+              "label": "Defense Innovation Unit — Work with us",
+              "url": "https://www.diu.mil/work-with-us"
+            },
+            {
+              "label": "10 U.S.C. 4022 — Authority for prototype projects",
+              "url": "https://www.law.cornell.edu/uscode/text/10/4022"
+            }
+          ]
+        }
+      ],
       "entryIds": [
         "st-001"
       ],
@@ -667,10 +859,61 @@
       "n": 9,
       "name": "Digital Asset Security",
       "angle": "The largest thefts break operations, not cryptography. Lower priority; existing coverage retained.",
-      "foundations": {
-        "title": "Key custody and signing",
-        "status": "Planned"
-      },
+      "foundations": [
+        {
+          "title": "Key custody and signing",
+          "status": "Planned"
+        },
+        {
+          "id": "fd-naming-thieves",
+          "title": "Who names a crypto thief, and how",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "Blockchain analysts trace stolen funds within hours, but a government names the state behind a theft through the FBI, Treasury or a court. Those channels carry different evidence standards and different consequences.",
+          "confidence": "High",
+          "sections": [
+            {
+              "head": "Tracing is fast",
+              "body": "Every transaction on a public blockchain is visible. Analytics firms such as Chainalysis and TRM Labs cluster addresses, follow funds through mixers and cross-chain bridges, and match patterns to past operations. Within hours of a large theft they often publish a likely attribution. That is analysis, not a government finding."
+            },
+            {
+              "head": "The FBI names the actor",
+              "body": "The FBI attributes through public service announcements and statements, often listing the attackers' addresses so exchanges can freeze funds. In February 2025 it attributed the $1.5 billion Bybit theft to North Korea's 'TraderTraitor' activity; in October 2026 it attributed the Binance theft to North Korea (see kc-001)."
+            },
+            {
+              "head": "Treasury sanctions the network",
+              "body": "OFAC designates people, entities and sometimes addresses, making it illegal for U.S. persons to deal with them. Treasury designated North Korea's Lazarus Group in 2019. Sanctions do not return funds, but they cut off exchanges and brokers that might cash them out."
+            },
+            {
+              "head": "Courts move the money",
+              "body": "Prosecutors file civil forfeiture complaints to seize traced funds, and private parties sue. In late 2026 Binance's custodian served Abu Dhabi court freezing orders (dated Nov. 18, reported Dec. 2) on the thieves' wallets by sending them tiny bitcoin payments carrying the notice, using the blockchain itself as the mailbox."
+            },
+            {
+              "head": "Why the channel matters",
+              "body": "A firm's attribution is fast but private and commercial. An FBI attribution carries government weight but rarely shows the evidence. A court record is slow but public and tested. The UN Security Council's panel of experts on North Korea, which documented these thefts for years, ended in April 2024 after a Russian veto, removing a multilateral record-keeper."
+            }
+          ],
+          "sources": [
+            {
+              "label": "FBI — PSA on North Korea and the Bybit theft (Feb. 26, 2025)",
+              "url": "https://www.ic3.gov/PSA/2025/PSA250226"
+            },
+            {
+              "label": "U.S. Treasury — Sanctions on North Korean cyber groups including Lazarus (Sept. 13, 2019)",
+              "url": "https://home.treasury.gov/news/press-releases/sm774"
+            },
+            {
+              "label": "CoinDesk — Binance serves court order via bitcoin payments (Dec. 2, 2026)",
+              "url": "https://coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+            },
+            {
+              "label": "UN Security Council — meeting record on the panel of experts veto (Mar. 28, 2024)",
+              "url": "https://press.un.org/en/2024/sc15648.doc.htm"
+            }
+          ]
+        }
+      ],
       "entryIds": [
         "kc-001"
       ],
@@ -682,12 +925,56 @@
       "draft": false,
       "name": "AI-Enabled Cyber Operations",
       "angle": "How language-model agents change the speed of finding, exploiting, and defending flaws. Scope limited to published threat-intelligence and government reporting; capability claims are attributed.",
-      "foundations": {
-        "title": "How AI changes the patch window",
-        "status": "Planned"
-      },
+      "foundations": [
+        {
+          "id": "fd-patch-window",
+          "title": "How AI changes the patch window",
+          "status": "Published",
+          "draft": false,
+          "date": "2026-12-02",
+          "summary": "The patch window is the time between a fix being published and attackers exploiting the flaw it fixes. AI agents are shrinking it from weeks toward hours. Government guidance in late 2026 agrees the techniques are old and the speed is new.",
+          "confidence": "High on the concept and the agencies' positions · Medium on how fast the window is closing across the whole internet",
+          "sections": [
+            {
+              "head": "What the window is",
+              "body": "When a vendor publishes a patch, it also reveals where the flaw was. Attackers compare the old and new code to find it and build an exploit for systems not yet patched (an n-day). The patch window is how long defenders have before that happens. Defenders need time to test patches, schedule downtime and reach every device."
+            },
+            {
+              "head": "What AI changes",
+              "body": "Google reported in November 2026 the first fully automated patch-to-exploit pipeline seen in use (ai-001). Agent frameworks such as ARTEX chain scanning, exploitation and lateral movement; the FBI and Canada's Cyber Centre report some intrusions reaching privileged access in under three hours (ai-002). Agent frameworks package much of that work, though agencies say human operators are still involved."
+            },
+            {
+              "head": "What governments say",
+              "body": "The UK NCSC (Nov. 24, 2026) calls it 'familiar weaknesses, exploited faster' and says the tools 'provide no new capability.' CISA (Nov. 30) says they 'do not change the tactics, techniques, and procedures' but allow 'greater speed and scale.' The advice is the same as before, applied faster: reduce what is exposed to the internet, patch by risk using CISA's Known Exploited Vulnerabilities list, use phishing-resistant multi-factor authentication, and segment networks."
+            },
+            {
+              "head": "The defender's dilemma",
+              "body": "If exploitation takes hours, human-paced patching loses. Automated patching closes the gap but can break systems, which matters most on military and industrial networks where an outage has physical effects. Exposure reduction avoids the race: a device not reachable from the internet does not need to be patched in three hours."
+            }
+          ],
+          "sources": [
+            {
+              "label": "UK NCSC — Familiar weaknesses, exploited faster (Nov. 24, 2026)",
+              "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+            },
+            {
+              "label": "CISA — Defending Against Malicious Use of Agentic Offensive Frameworks (Nov. 30, 2026)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+            },
+            {
+              "label": "CISA — Known Exploited Vulnerabilities Catalog",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "FBI — FLASH-20261113-001 on ARTEX (Nov. 13, 2026)",
+              "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+            }
+          ]
+        }
+      ],
       "entryIds": [
-        "ai-001"
+        "ai-001",
+        "ai-002"
       ],
       "closingQuestion": "When both attack and defense run at machine speed, where does a human still have to be in the loop, and what does that cost?"
     }

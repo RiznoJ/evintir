@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-04",
   "note": "Deep dives and the ecosystem map for Cryptologic Watch. Items marked draft show only on localhost.",
   "deepDives": [
     {
@@ -49,6 +49,12 @@
         {
           "head": "November 2026 developments",
           "body": "BIS extended its suspension of the Affiliates Rule to Jan. 10, 2027 (FR Doc. 2026-22793, Nov. 9), tied to the U.S.–China trade truce; that date is the next decision point for export-control coverage of subsidiaries. DOE's Office of Science issued an RFI on cryogenic and quantum-HPC integration testbeds (responses due Dec. 17), a sign that the cooling layer is now treated as research infrastructure. SEALSQ, a Swiss company, signed a non-binding letter of intent to acquire Australia's QuintessenceLabs, which makes quantum random-number generators, QKD, and key-management products. Terms are undisclosed, closing is targeted for H1 2027, and foreign-investment approvals are required."
+        },
+        {
+          "draft": false,
+          "head": "December 2026 developments",
+          "body": "Export-control data became a target in its own right. Canada confirmed on Dec. 1 that NEXCOL, Global Affairs' export-permit system, was compromised in AI-enabled intrusions (more than 125,000 documents, more than 4,600 parties; no attribution). Export-permit files of this kind record who seeks to export controlled technology, which can include quantum and cryogenic items, and to whom; the government has not said what data was accessed. Enforcement continued: BIS added seven entities in Malaysia, Singapore and Thailand to the Entity List (Federal Register, Nov. 25) for diverting advanced computing chips, with a presumption of denial; no quantum items were involved. A BIS interim final rule (mid-November) placed an end-use control on remote access to advanced chips through foreign data centers serving entities headquartered in China, Macau or other arms-embargoed (D:5) countries and formally rescinded the AI Diffusion Rule (per Akin Gump's summary). In France, national-strategy funding of €14 million went to the Qubit Control 2030 project to build control electronics for 1,000 qubits by 2028 and 10,000 by 2030 (company-reported targets).",
+          "confidence": "High (Canada, Entity List) · Medium (BIS rule details and France via secondary summaries)"
         }
       ],
       "openQuestion": "If the scarcest input to American quantum computers comes from the nuclear weapons complex, and the control electronics come largely from allies, is quantum supply-chain security a national project or an alliance one? And does restricting exports to China buy time, or does it fund China's independence?",
@@ -112,9 +118,24 @@
         {
           "label": "GlobeNewswire — SEALSQ LOI to acquire QuintessenceLabs (Nov. 18, 2026)",
           "url": "https://globenewswire.com/news-release/2026/11/18/3405454/0/en/sealsq-signs-a-loi-to-acquire-quintessencelabs-with-the-objective-of-creating-a-world-leader-in-the-vertical-quantum-security-stack.html"
+        },
+        {
+          "label": "Federal Register — Additions to the Entity List (Nov. 25, 2026)",
+          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+          "draft": false
+        },
+        {
+          "label": "Akin Gump — BIS remote-access rule and AI Diffusion rescission (Nov. 2026)",
+          "url": "https://www.akingump.com/en/insights/alerts/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule",
+          "draft": false
+        },
+        {
+          "label": "The Quantum Insider — French national quantum update (Nov. 30, 2026)",
+          "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+          "draft": false
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-04"
     },
     {
       "id": "eco-02",
@@ -275,6 +296,12 @@
         {
           "head": "November 2026 developments",
           "body": "The Commission on U.S. Quantum Primacy (SCSP) published a preliminary report without dollar figures; its final report is due in spring 2027. On Nov. 13, Commerce's CHIPS R&D Office finalized an award of up to $100 million to Atom Computing, part of $2.01 billion in May letters of intent that come with minority government equity stakes in seven quantum firms (IBM $1 billion; GlobalFoundries $375 million for about 1%; Diraq up to $38 million; others $100 million). Quantinuum's award was finalized Sept. 8. Taking equity in exchange for funding is a new model for U.S. quantum funding."
+        },
+        {
+          "draft": false,
+          "head": "December 2026 developments",
+          "body": "Commerce finalized Diraq's CHIPS R&D award of up to $38 million on Nov. 24 (NIST release), moving it from the May letters of intent to a signed award. Diraq is also a DARPA QBI Stage C performer, so one firm now holds both a Commerce manufacturing award and a place in DARPA's verification program.",
+          "confidence": "High"
         }
       ],
       "openQuestion": "When private investors fund quantum hardware at the scale of the federal research budget, what does the government actually control? Is buying verification and setting deadlines enough influence, or does a strategic technology need public ownership of more of the stack?",
@@ -334,9 +361,14 @@
         {
           "label": "The Quantum Insider — how the Commerce awards and equity terms work",
           "url": "https://thequantuminsider.com/2026/11/20/how-the-department-of-commerces-quantum-awards-work-and-what-companies-give-in-return"
+        },
+        {
+          "label": "NIST — Commerce finalizes CHIPS R&D award to Diraq (Nov. 24, 2026)",
+          "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq",
+          "draft": false
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-04"
     },
     {
       "id": "eco-04",
@@ -375,6 +407,12 @@
         {
           "head": "November 2026 developments",
           "body": "China: Brazil's science ministry reported that parts for two quantum computers built by CETC (about R$83 million) arrived in João Pessoa on Nov. 16, with assembly from Nov. 24, tests in January 2027, and Chinese specialists training Brazilian staff. CETC is on the DoD's Section 1260H list of Chinese military companies. Modality and qubit count are unknown, and the main report relied on machine translation. Europe: a leaked draft EU Quantum Act would favor European suppliers and set computing and security targets (low confidence until the Commission publishes text). Israel: IOSCO reports that Israel has directed banks and licensed payment providers to prepare formal quantum-readiness plans. South Korea: NIS published draft PQC migration guidance for public agencies."
+        },
+        {
+          "draft": false,
+          "head": "December 2026 developments",
+          "body": "Europe: the Commission formally proposed the Quantum Act on Nov. 25, replacing the leaked-draft line above. It would require post-quantum cryptography in certain NIS2-scope public procurement, limit quantum-technology procurement to 'Union-controlled entities,' and create governance bodies (a Quantum Strategy Board and a European Quantum Alliance), but allocates no fixed budget, with new lines expected in the 2028–2034 EU budget (see pqc-002). Nordic ministers signed a joint research declaration on quantum on Nov. 26, with no funding. United Kingdom: the National Cyber Action Plan slipped again; officials cited anonymously by The Record target Dec. 9, and budget lines include £70 million for an NCSC AI vulnerability-hunting centre and £40 million for a National Agentic Security Unit. Israel: an INSS paper ('Quantum Computer Applications,' Nov. 17) warns that the quantum transition threatens 'the erosion of Israel's qualitative edge' and that the central military risk is 'the collapse of current encryption systems.' It notes the 2020 national program's NIS 1.5 billion budget and ranks Israel second to China in quantum investment relative to GDP. Microsoft is reportedly building an Israeli team for AI tools that inventory vulnerable cryptography (Calcalist, unnamed sourcing). Quantum X Labs and Elbit's C4I & Cyber unit signed a joint R&D agreement with no disclosed scope (low significance). China: a USTC preprint (IACR ePrint 2026/2386) claims a classical subexponential algorithm for lattice families like Kyber and Dilithium as dimension grows, while stating that the concrete security of standardized parameters is not reduced (unreviewed). South Korea: the draft PQC guidance noted above sets 2031 for critical systems, four years earlier than the previous 2035 target; finals are due in H1 2027.",
+          "confidence": "High (Commission, INSS, Nordic) · Medium (UK date and Microsoft Israel: anonymous or single-source)"
         }
       ],
       "openQuestion": "Is quantum a race with one winner, or a set of separate contests (computing, communications, sensing) that different countries can win at the same time? If China leads in quantum networks while the U.S. leads in verified computing, which lead matters more for intelligence, and who would know first?",
@@ -454,9 +492,39 @@
         {
           "label": "IOSCO — PD833 (primary)",
           "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD833.pdf"
+        },
+        {
+          "label": "European Commission — Quantum Act explained (Nov. 25, 2026)",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/quantum-act-explained",
+          "draft": false
+        },
+        {
+          "label": "Nordic Council of Ministers — Joint declaration on quantum technology (Nov. 26, 2026)",
+          "url": "https://www.norden.org/en/declaration/joint-declaration-nordic-research-cooperation-quantum-technology",
+          "draft": false
+        },
+        {
+          "label": "The Record — UK delays National Cyber Action Plan again",
+          "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+          "draft": false
+        },
+        {
+          "label": "INSS — Quantum Computer Applications (Nov. 17, 2026)",
+          "url": "https://www.inss.org.il/wp-content/uploads/2026/11/technology-platform-17112026-1.pdf",
+          "draft": false
+        },
+        {
+          "label": "Techtime — Quantum X Labs and Elbit agreement (Nov. 24, 2026)",
+          "url": "https://techtime.news/2026/11/24/quantum-x-labs-2",
+          "draft": false
+        },
+        {
+          "label": "IACR ePrint 2026/2386 — USTC lattice preprint",
+          "url": "https://eprint.iacr.org/2026/2386",
+          "draft": false
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-04"
     },
     {
       "id": "eco-05",
@@ -619,6 +687,12 @@
         {
           "head": "November 2026: counterintelligence and offense in the news",
           "body": "Counterintelligence: the FBI's QIST Counterintelligence Protection Team publicly flagged insider, cyber, and supply-chain threats to quantum firms, and FBI Chicago now sits on the Bloch hub board. A Russian national, Igor D'iu, was indicted in the Northern District of California (announced Nov. 18) for allegedly acting as an agent of a foreign government and surveilling employees of a Silicon Valley company that arms Ukraine. The FBI affidavit says the activity bears the hallmarks of Russian intelligence but names no service. Collection: Romania's SRI said on Nov. 11 that it contained a Russia-linked intrusion aimed at intercepting NATO and EU email; ESET ties the tooling to Turla, and Russia denies involvement. Google described a ColdRiver ('Cold Relic') campaign that took over admin accounts and phished Microsoft tokens by impersonating contacts over encrypted messengers. Allied posture: the UK National Cyber Force opened its headquarters in Samlesbury, Lancashire on Nov. 16, staffed by GCHQ, MOD, SIS, and Dstl personnel, with £5 billion committed through 2030. Automation: GTIG reports the first fully automated patch-to-exploit pipeline seen in use (see ai-001)."
+        },
+        {
+          "draft": false,
+          "head": "December 2026: counterintelligence and offense in the news",
+          "body": "Allied doctrine: Germany's Bundestag passed an intelligence reform on Nov. 13 (308 to 190, 71 abstentions) that lets the BND and BfV act against threats, not only report them, including access to threat actors' IT systems, with prior approval by an independent control council. How the final law handles software vulnerabilities, including when flaws the services hold must be disclosed, is not clear from official summaries (see p21). Counterintelligence: Germany's Federal Prosecutor announced on Dec. 1 that it had indicted two people (filed Nov. 12) for working for 'a Russian intelligence service' and surveilling a businessman who supplies drones to Ukraine, in preparation for what prosecutors describe as an intelligence-directed killing operation. The pattern resembles the D'iu case above, where an FBI affidavit described the hallmarks of Russian intelligence without naming a service. Canada: the compromise of its export-permit system (Dec. 1) is unattributed, but the data has obvious counterintelligence value (see ai-002).",
+          "confidence": "High (Bundestag, Generalbundesanwalt) · Medium (vulnerability-handling detail)"
         }
       ],
       "openQuestion": "If every state assumes its rivals are already storing its encrypted traffic, does that assumption change behavior today, for example by making leaders more cautious about what they transmit? Or does it mostly change budgets? And if one side quietly gained the ability to read old traffic, would the first sign be a public breakthrough, or a change in how that side behaves?",
@@ -686,9 +760,24 @@
         {
           "label": "The Record — UK National Cyber Force headquarters opens",
           "url": "https://therecord.media/uk-national-cyber-force-headquarters-opens"
+        },
+        {
+          "label": "Bundestag — intelligence reform passed (Nov. 13, 2026)",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
+          "draft": false
+        },
+        {
+          "label": "Generalbundesanwalt — indictment press release (Dec. 1, 2026)",
+          "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html",
+          "draft": false
+        },
+        {
+          "label": "The Record — German parliament gives spy agencies hacking powers",
+          "url": "https://therecord.media/german-parliament-passes-law-giving-spy-agencies-hacking-power",
+          "draft": false
         }
       ],
-      "updated": "2026-11-23"
+      "updated": "2026-12-04"
     }
   ],
   "map": {
@@ -844,6 +933,13 @@
             "where": "Sydney, Australia; U.S. offices",
             "role": "Quantum navigation and control software; DARPA RoQS awardee",
             "url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
+          },
+          {
+            "draft": false,
+            "name": "Diraq",
+            "where": "Sydney, Australia (U.S. operations)",
+            "role": "Silicon spin qubits; QBI Stage C; CHIPS R&D award",
+            "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq"
           }
         ]
       },
@@ -932,6 +1028,13 @@
             "where": "Arlington, VA",
             "role": "CIA-founded investor; backs Q-CTRL",
             "url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
+          },
+          {
+            "draft": false,
+            "name": "EU Quantum Act (proposed)",
+            "where": "Brussels",
+            "role": "PQC in NIS2 public procurement; 'Union-controlled' quantum procurement",
+            "url": "https://digital-strategy.ec.europa.eu/en/faqs/quantum-act-explained"
           }
         ]
       }
@@ -1002,6 +1105,20 @@
         "rel": "anchors",
         "to": "National Quantum Algorithm Center (IQMP)",
         "note": "Quantum System Two live Nov. 6, 2026; at UChicago Hyde Park Labs until IQMP opens"
+      },
+      {
+        "draft": false,
+        "from": "Commerce CHIPS R&D Office",
+        "rel": "funds",
+        "to": "Diraq",
+        "note": "Up to $38M, finalized Nov. 24, 2026"
+      },
+      {
+        "draft": false,
+        "from": "DARPA (QBI)",
+        "rel": "verifies",
+        "to": "Diraq",
+        "note": "Stage C performer"
       }
     ],
     "sourceNote": "Every organization and link is drawn from the sources cited in the deep dives above. Locations are headquarters or the relevant site."

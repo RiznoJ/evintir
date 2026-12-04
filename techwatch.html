@@ -32,6 +32,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tech Watch — Evintir</title>
+  <meta name="description" content="Tech Watch: short, sourced summaries of DARPA and defense-technology video coverage, organized by topic and theater.">
+  <link rel="canonical" href="https://riznoj.github.io/evintir/techwatch.html">
+  <meta property="og:site_name" content="Evintir">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tech Watch — Evintir">
+  <meta property="og:description" content="Tech Watch: short, sourced summaries of DARPA and defense-technology video coverage, organized by topic and theater.">
+  <meta property="og:url" content="https://riznoj.github.io/evintir/techwatch.html">
+  <meta name="twitter:card" content="summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -152,6 +160,15 @@
       header { padding: 16px; } main { padding: 16px 16px 32px; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+    .tw-simple-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; position: sticky; top: 0; z-index: 5;
+      background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .tw-simple-bar input { flex: 2 1 220px; }
+    .tw-simple-bar select { flex: 1 1 120px; }
+    .tw-simple-bar input, .tw-simple-bar select { background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+      padding: 9px 10px; font-family: var(--mono); font-size: 13px; }
+    .tw-month { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--brass);
+      margin: 18px 0 8px; grid-column: 1 / -1; }
   </style>
 </head>
 
@@ -170,6 +187,7 @@
     <a href="analyst.html">Analysis</a>
     <a href="techwatch.html" class="active">Tech Watch</a>
     <a href="cryptologic.html">Cryptologic Watch</a>
+    <a href="library.html">Library</a>
   </nav>
 
   <main>
@@ -178,6 +196,14 @@
       <div class="tw-disclosure-text" id="twDisclosure"></div>
     </div>
 
+    <div class="tw-simple-bar">
+      <input type="search" id="twQ" placeholder="Search Tech Watch: e.g. F-35, quantum, drones" aria-label="Search Tech Watch">
+      <select id="twSelTopic" aria-label="Topic"></select>
+      <select id="twSelTheater" aria-label="Theater"></select>
+      <select id="twSelSource" aria-label="Source"></select>
+      <select id="twSelDate" aria-label="Date"><option value="all">Any date</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="floor">Since Feb 2026</option></select>
+    </div>
+    <div hidden>
     <div class="filter-group">
       <div class="filter-group-label">Topic</div>
       <div class="filters" id="twTopicFilters"></div>
@@ -208,6 +234,7 @@
       <input type="text" id="twSearch" placeholder="Search headlines and blurbs…" aria-label="Search Tech Watch entries">
     </div>
 
+    </div>
     <div class="tw-toolbar">
       <div class="tw-count" id="twCount"></div>
       <button type="button" class="tw-reset-btn" id="twReset" hidden>Reset filters</button>
@@ -483,6 +510,33 @@
       scrollToHash();
     }
     boot();
+  </script>
+  <script>
+  // Simple filter bar: one search box + dropdowns (with counts). Drives the same state as the old chips.
+  (function () {
+    const $ = id => document.getElementById(id);
+    function opts(sel, label, entries, cur) {
+      sel.innerHTML = `<option value="">${label}</option>` + entries.map(([v, n]) =>
+        `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(v)} (${n})</option>`).join("");
+    }
+    function count(arr) { const m = new Map(); arr.forEach(x => m.set(x, (m.get(x) || 0) + 1)); return [...m].sort((a, b) => b[1] - a[1]); }
+    function first(set) { return set.size ? [...set][0] : ""; }
+    function sync() {
+      const items = TECHWATCH.items || [];
+      opts($("twSelTopic"), "All topics", count(items.map(i => i.topic)), first(state.topics));
+      opts($("twSelTheater"), "All theaters", count(items.flatMap(i => i.theaters || [])), first(state.theaters));
+      opts($("twSelSource"), "All sources", count(items.flatMap(i => [...new Set((i.videos || []).map(v => v.channel))])), first(state.channels));
+      $("twSelDate").value = state.dateRange; if ($("twQ").value !== state.search) $("twQ").value = state.search;
+    }
+    const _renderAll = renderAll;
+    renderAll = function () { _renderAll(); sync(); };
+    function pick(set, v) { set.clear(); if (v) set.add(v); renderAll(); }
+    $("twSelTopic").addEventListener("change", e => pick(state.topics, e.target.value));
+    $("twSelTheater").addEventListener("change", e => pick(state.theaters, e.target.value));
+    $("twSelSource").addEventListener("change", e => pick(state.channels, e.target.value));
+    $("twSelDate").addEventListener("change", e => { state.dateRange = e.target.value; renderAll(); });
+    $("twQ").addEventListener("input", e => { state.search = e.target.value; const old = $("twSearch"); if (old) old.value = e.target.value; renderAll(); });
+  })();
   </script>
 </body>
 </html>

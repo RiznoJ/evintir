@@ -3,6 +3,39 @@
 Maintained per CLAUDE.md operating notes. Overwrite stale entries, don't append forever.
 
 ## Works now that didn't before
+- **Dec 4, 2026 batch (live)**: applied with apply_dec4.py (supersedes apply_dec2.py).
+  - Published the Dec 2 batch after a consistency/depth edit: ai-002, lat-001,
+    pqc-002, prov-001; 18 updates; December sections in eco-01/03/04 and off-01;
+    6 explainers; map +Diraq, +EU Quantum Act; glossary +13; posts p19-p23
+    (Canada, Taiwan, Germany, South Korea, Saudi Arabia); Canada + Taiwan on the map.
+  - Findability: scripts/build_pages.py generates read/<id>.html for every
+    published piece, library.html (search + filters), data/library.json and
+    sitemap.xml; .github/workflows/build-pages.yml reruns it on content pushes.
+    Map page has a "Latest from Evintir" strip; all pages have a Library tab and
+    description/Open Graph tags.
+  - Tech Watch: new topics "Combat Aircraft & Air Power" and "Quantum & Advanced
+    Computing" (Sandboxx aircraft videos were being filtered out as irrelevant);
+    13 curated clusters approved (curated_key field marks them).
+  - Next: verify the site in Google Search Console and submit sitemap.xml.
+- **Dec 2, 2026 batch (all drafts, localhost only until flipped)**: applied with
+  apply_dec2.py.
+  - Cryptologic: 4 new entries (ai-002 ARTEX + Canada breach, lat-001 AI lattice
+    cryptanalysis, pqc-002 EU Quantum Act + allied PQC dates, prov-001 EU AI
+    marking rule, the first Track 7 entry); draft updates on pqc-001, qc-001,
+    qn-001, pnt-001, seab-001, kc-001, tel-001, ai-001; "December 2026" sections
+    in eco-01, eco-03, eco-04, off-01; 6 explainers (fd-prepos, fd-cable-faults,
+    fd-provenance, fd-dod-buys, fd-naming-thieves, fd-patch-window); map +Diraq,
+    +EU Quantum Act; glossary +13.
+  - Map: Canada and Taiwan added to countries.js and fetch_feeds.py keywords.
+    Deep Analysis posts p19-p23 (Canada, Taiwan, Germany, South Korea, Saudi Arabia).
+  - Code: index.html and analyst.html hide notes with "draft": true on the live
+    site; cryptologic.html also hides draft deep-dive sections, map items/links,
+    and sources inside published items.
+  - Known limits: Taiwan coat-of-arms filename unconfirmed (badge falls back to
+    "TA" if wrong); Canada/Taiwan have no risk history until the feed runs.
+  - Not done on purpose: rework of fd-lawful-intercept (would change published
+    text); anonymous-only stories (IC OSINT system, Air Force Cloud One, tanker
+    probe) left out per the on-record rule.
 - **Cryptologic Watch backlog catch-up (2026-11-23)**: every open morning-brief
   item from Nov 11–23, plus 4 stories Evin brought (Google GTIG autonomous
   exploitation, NVIDIA QEC decoder, DeepMind Signal verification, Anduril),

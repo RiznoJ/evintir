@@ -110,6 +110,8 @@ COUNTRY_KEYWORDS = {
     "United Arab Emirates": ["united arab emirates", "abu dhabi", "dubai", "emirati"],
     "Qatar":          ["qatar", "qatari", "doha"],
     "Kuwait":         ["kuwait", "kuwaiti"],
+    "Canada":         ["canada", "canadian", "ottawa"],
+    "Taiwan":         ["taiwan", "taiwanese", "taipei"],
 }
 
 # ---------------------------------------------------------------------------

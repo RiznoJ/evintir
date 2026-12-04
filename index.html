@@ -28,6 +28,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Evintir — Public-Source Strategic Monitor</title>
+  <meta name="description" content="Evintir: a public, unclassified strategic monitor with a world risk map, country analysis, and Cryptologic Watch coverage of post-quantum cryptography, quantum technology and cyber operations.">
+  <link rel="canonical" href="https://riznoj.github.io/evintir/">
+  <meta property="og:site_name" content="Evintir">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Evintir — Public-Source Strategic Monitor">
+  <meta property="og:description" content="Evintir: a public, unclassified strategic monitor with a world risk map, country analysis, and Cryptologic Watch coverage of post-quantum cryptography, quantum technology and cyber operations.">
+  <meta property="og:url" content="https://riznoj.github.io/evintir/">
+  <meta name="twitter:card" content="summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -373,9 +381,12 @@
     <a href="analyst.html">Analysis</a>
     <a href="techwatch.html">Tech Watch</a>
     <a href="cryptologic.html">Cryptologic Watch</a>
+    <a href="library.html">Library</a>
   </nav>
 
   <main>
+    <div class="eyebrow">Latest from Evintir · <a href="library.html" style="color:var(--brass)">Browse the full Library</a></div>
+    <div id="latest" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:8px"></div>
     <div class="eyebrow">Situation Map — one marker per event, colored by risk band</div>
     <div id="map" role="img" aria-label="World map of tracked events">
       <div class="map-legend">
@@ -1025,7 +1036,7 @@
         const res = await fetch("data/notes.json", { cache: "no-store" });
         if (!res.ok) throw new Error("HTTP " + res.status);
         const j = await res.json();
-        NOTES = Array.isArray(j) ? j : (j.posts || []);
+        NOTES = (Array.isArray(j) ? j : (j.posts || [])).filter(p => !p.draft || ["localhost", "127.0.0.1", "[::1]", "::1"].includes(location.hostname)); // drafts: localhost only
       } catch (err) {
         console.warn("Could not load data/notes.json — using fallback.", err);
         NOTES = NOTES_FALLBACK;
@@ -1058,6 +1069,14 @@
       applyDeepLink();        // needs countryMarkers, which renderCountryLayer just populated
     }
     boot();
+  </script>
+  <script>
+  // "Latest from Evintir": newest 6 pieces from data/library.json (built by scripts/build_pages.py).
+  fetch("data/library.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => {
+    const el = document.getElementById("latest"); if (!el || !j) return;
+    const e = s => String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+    el.innerHTML = j.items.slice(0, 6).map(i => `<a href="${e(i.url)}" style="display:block;background:var(--panel);border:1px solid var(--line);padding:12px 14px;text-decoration:none;color:var(--ink)"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass)">${e(i.kind)} · ${e(i.where)}</div><div style="font-weight:600;margin:4px 0">${e(i.title)}</div><div style="font-family:var(--mono);font-size:11px;color:var(--muted)">${e(i.date)}</div></a>`).join("");
+  }).catch(() => {});
   </script>
 </body>
 </html>

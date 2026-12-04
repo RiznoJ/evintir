@@ -32,6 +32,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Analyst Notes — Evintir</title>
+  <meta name="description" content="Evintir country analysis: sourced, confidence-labeled assessments of national security strategy, defense procurement, cyber and intelligence developments, from public sources.">
+  <link rel="canonical" href="https://riznoj.github.io/evintir/analyst.html">
+  <meta property="og:site_name" content="Evintir">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Analyst Notes — Evintir">
+  <meta property="og:description" content="Evintir country analysis: sourced, confidence-labeled assessments of national security strategy, defense procurement, cyber and intelligence developments, from public sources.">
+  <meta property="og:url" content="https://riznoj.github.io/evintir/analyst.html">
+  <meta name="twitter:card" content="summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -223,6 +231,7 @@
     <a href="analyst.html" class="active">Analysis</a>
     <a href="techwatch.html">Tech Watch</a>
     <a href="cryptologic.html">Cryptologic Watch</a>
+    <a href="library.html">Library</a>
   </nav>
 
   <main>
@@ -516,7 +525,7 @@
 
       if (notesRes.status === "fulfilled") {
         const j = notesRes.value;
-        POSTS = Array.isArray(j) ? j : (j.posts || []);
+        POSTS = (Array.isArray(j) ? j : (j.posts || [])).filter(p => !p.draft || ["localhost", "127.0.0.1", "[::1]", "::1"].includes(location.hostname)); // drafts: localhost only
       } else {
         console.warn("Could not load data/notes.json — using fallback sample.");
         POSTS = POSTS_FALLBACK;

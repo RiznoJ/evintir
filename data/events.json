@@ -1,39 +1,62 @@
 {
-  "generated_at": "2026-12-19T16:14:43+00:00",
+  "generated_at": "2026-12-19T20:41:46+00:00",
   "note": "Auto-generated from public RSS feeds. Confidence 'Unverified' means no human review yet. Coordinates are region centroids.",
   "sources": [
     {
       "source": "CISA Advisories",
       "ok": true,
       "entries_this_run": 25,
-      "last_success": "2026-12-19T16:14:42+00:00"
+      "last_success": "2026-12-19T20:41:44+00:00"
     },
     {
       "source": "BBC World",
       "ok": true,
-      "entries_this_run": 25,
-      "last_success": "2026-12-19T16:14:42+00:00"
+      "entries_this_run": 23,
+      "last_success": "2026-12-19T20:41:44+00:00"
     },
     {
       "source": "Al Jazeera",
       "ok": true,
       "entries_this_run": 25,
-      "last_success": "2026-12-19T16:14:42+00:00"
+      "last_success": "2026-12-19T20:41:44+00:00"
     },
     {
       "source": "gCaptain (maritime)",
       "ok": true,
       "entries_this_run": 12,
-      "last_success": "2026-12-19T16:14:42+00:00"
+      "last_success": "2026-12-19T20:41:44+00:00"
     },
     {
       "source": "U.S. DoD Releases",
       "ok": true,
       "entries_this_run": 13,
-      "last_success": "2026-12-19T16:14:42+00:00"
+      "last_success": "2026-12-19T20:41:44+00:00"
     }
   ],
   "events": [
+    {
+      "id": "RSS-a37bd512ee",
+      "date": "2026-12-19",
+      "region": "Middle East",
+      "location": "Middle East",
+      "lat": 29.0,
+      "lon": 45.0,
+      "category": "Military",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "summary": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 9,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Israel"
+      ]
+    },
     {
       "id": "RSS-2216d25cb2",
       "date": "2026-12-19",
@@ -58,27 +81,25 @@
       ]
     },
     {
-      "id": "RSS-2ded4a5dae",
+      "id": "RSS-1ef67459ac",
       "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
+      "region": "Europe / Russia-Ukraine",
+      "location": "Europe / Russia-Ukraine",
+      "lat": 49.0,
+      "lon": 32.0,
       "category": "Military",
       "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-      "summary": "Nepal, Syria want \u2018accountability\u2019 after Israeli strike killed peacekeepers",
+      "source_name": "gCaptain (maritime)",
+      "source_url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+      "summary": "Search For Missing Captain Continues After Black Sea Drone Strikes",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
-      "risk_score": 9,
+      "risk_score": 8,
       "tags": [
         "rss",
         "auto-ingested"
       ],
-      "country_tags": [
-        "Israel"
-      ]
+      "country_tags": []
     },
     {
       "id": "RSS-19d5fb45d9",
@@ -104,6 +125,29 @@
       ]
     },
     {
+      "id": "RSS-0998784221",
+      "date": "2026-12-19",
+      "region": "Europe / Russia-Ukraine",
+      "location": "Europe / Russia-Ukraine",
+      "lat": 49.0,
+      "lon": 32.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 6,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Ukraine"
+      ]
+    },
+    {
       "id": "RSS-a23ede57b5",
       "date": "2026-12-19",
       "region": "Europe / Russia-Ukraine",
@@ -125,6 +169,73 @@
       "country_tags": [
         "Russia",
         "Ukraine"
+      ]
+    },
+    {
+      "id": "RSS-3946919c35",
+      "date": "2026-12-19",
+      "region": "Middle East",
+      "location": "Middle East",
+      "lat": 29.0,
+      "lon": 45.0,
+      "category": "Maritime",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "summary": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 6,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Saudi Arabia"
+      ]
+    },
+    {
+      "id": "RSS-b117f0a8e6",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Energy",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+      "summary": "Gas station explosion injures several and destroys cars in Nigeria",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 6,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-82eec8b8e6",
+      "date": "2026-12-19",
+      "region": "Middle East",
+      "location": "Middle East",
+      "lat": 29.0,
+      "lon": 45.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "summary": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 6,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Saudi Arabia"
       ]
     },
     {
@@ -176,7 +287,28 @@
       ]
     },
     {
-      "id": "RSS-b9ede1a994",
+      "id": "RSS-e9f69e8447",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Maritime",
+      "event_type": "Public news report",
+      "source_name": "gCaptain (maritime)",
+      "source_url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+      "summary": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 4,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-bf895e4f04",
       "date": "2026-12-19",
       "region": "Middle East",
       "location": "Middle East",
@@ -184,12 +316,12 @@
       "lon": 45.0,
       "category": "Geopolitical",
       "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-      "summary": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
-      "risk_score": 6,
+      "risk_score": 3,
       "tags": [
         "rss",
         "auto-ingested"
@@ -199,7 +331,7 @@
       ]
     },
     {
-      "id": "RSS-060af2479c",
+      "id": "RSS-e38d62729d",
       "date": "2026-12-19",
       "region": "Global",
       "location": "Global",
@@ -208,8 +340,8 @@
       "category": "Geopolitical",
       "event_type": "Public news report",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "summary": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -241,7 +373,7 @@
       "country_tags": []
     },
     {
-      "id": "RSS-c01f818c0f",
+      "id": "RSS-2a58502ed3",
       "date": "2026-12-19",
       "region": "Global",
       "location": "Global",
@@ -250,8 +382,8 @@
       "category": "Geopolitical",
       "event_type": "Public news report",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -285,27 +417,6 @@
       ]
     },
     {
-      "id": "RSS-2a58502ed3",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
       "id": "RSS-c063edf981",
       "date": "2026-12-19",
       "region": "Global",
@@ -327,7 +438,7 @@
       "country_tags": []
     },
     {
-      "id": "RSS-bd0755e589",
+      "id": "RSS-060af2479c",
       "date": "2026-12-19",
       "region": "Global",
       "location": "Global",
@@ -336,8 +447,8 @@
       "category": "Geopolitical",
       "event_type": "Public news report",
       "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "Sydney to host William's environmental Earthshot Prize in 2027",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -345,9 +456,28 @@
         "rss",
         "auto-ingested"
       ],
-      "country_tags": [
-        "Japan"
-      ]
+      "country_tags": []
+    },
+    {
+      "id": "RSS-c01f818c0f",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
     },
     {
       "id": "RSS-95e8e3513b",
@@ -361,27 +491,6 @@
       "source_name": "BBC World",
       "source_url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "summary": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-9d3aae27a8",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -478,6 +587,182 @@
       ]
     },
     {
+      "id": "RSS-73f072358b",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+      "summary": "Spotify Wrapped: How much does it know about you?",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-b308388adb",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "summary": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-a0cbb49e5a",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+      "summary": "Why does London say Wallahi?",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "United Kingdom"
+      ]
+    },
+    {
+      "id": "RSS-3a0d09363f",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "summary": "Why Nigeria\u2019s battleground state is split ahead of January elections",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-27b77d2572",
+      "date": "2026-12-19",
+      "region": "Middle East",
+      "location": "Middle East",
+      "lat": 29.0,
+      "lon": 45.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "summary": "Jerusalem\u2019s Latin Patriarch visits Gaza City",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Israel"
+      ]
+    },
+    {
+      "id": "RSS-4e855f3141",
+      "date": "2026-12-19",
+      "region": "Indo-Pacific",
+      "location": "Indo-Pacific",
+      "lat": 18.0,
+      "lon": 118.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "summary": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "China"
+      ]
+    },
+    {
+      "id": "RSS-348eeb8d7e",
+      "date": "2026-12-19",
+      "region": "Global",
+      "location": "Global",
+      "lat": 10.0,
+      "lon": 0.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+      "summary": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": []
+    },
+    {
+      "id": "RSS-2e60650162",
+      "date": "2026-12-19",
+      "region": "Middle East",
+      "location": "Middle East",
+      "lat": 29.0,
+      "lon": 45.0,
+      "category": "Geopolitical",
+      "event_type": "Public news report",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+      "summary": "\u2018Palestinian prisoners\u2019 protest Israel\u2019s death penalty law outside embassy",
+      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
+      "confidence": "Unverified",
+      "risk_score": 3,
+      "tags": [
+        "rss",
+        "auto-ingested"
+      ],
+      "country_tags": [
+        "Israel"
+      ]
+    },
+    {
       "id": "RSS-f2246d18e9",
       "date": "2026-12-19",
       "region": "Middle East",
@@ -532,7 +817,7 @@
       "event_type": "Public news report",
       "source_name": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-      "summary": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "summary": "Liverpool 2-1 Tottenham Hotspur: Premier League \u2013 as it happened",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -643,7 +928,7 @@
       "event_type": "Public news report",
       "source_name": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-      "summary": "France deploys police nationwide ahead of cost-of-living protests",
+      "summary": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -697,224 +982,6 @@
       ],
       "country_tags": [
         "Iran"
-      ]
-    },
-    {
-      "id": "RSS-4b2a872614",
-      "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-      "summary": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-094de4f376",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-      "summary": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-57c8f2d7a1",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-      "summary": "Why is the world fighting over AI chips?",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-95f4249cd0",
-      "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-      "summary": "UNIFIL\u2019s 48 years in Lebanon: A history of the UN\u2019s deadliest mission",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-0a04a12aec",
-      "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-      "summary": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-ef9c316ab4",
-      "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-      "summary": "What is the scale of Israel\u2019s \u2018operation\u2019 in the occupied West Bank?",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": [
-        "Israel"
-      ]
-    },
-    {
-      "id": "RSS-6941716178",
-      "date": "2026-12-19",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-      "summary": "Proposed $7bn US weapons deal for Israel: What we know",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": [
-        "Israel"
-      ]
-    },
-    {
-      "id": "RSS-513064e0a6",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-      "summary": "India\u2019s food safety crisis: A growing threat to public health",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": [
-        "India"
-      ]
-    },
-    {
-      "id": "RSS-5de8ed1904",
-      "date": "2026-12-19",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-      "summary": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-8b8480485e",
-      "date": "2026-12-19",
-      "region": "Indo-Pacific",
-      "location": "Indo-Pacific",
-      "lat": 18.0,
-      "lon": 118.0,
-      "category": "Military",
-      "event_type": "Public news report",
-      "source_name": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "summary": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": [
-        "South Korea"
       ]
     },
     {
@@ -994,69 +1061,6 @@
       "source_name": "CISA Advisories",
       "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "summary": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-4b35dddc92",
-      "date": "2026-12-18",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-52bd824d3c",
-      "date": "2026-12-18",
-      "region": "Middle East",
-      "location": "Middle East",
-      "lat": 29.0,
-      "lon": 45.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "summary": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-029ccae4c6",
-      "date": "2026-12-18",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Geopolitical",
-      "event_type": "Public news report",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
@@ -1649,48 +1653,6 @@
       "source_name": "gCaptain (maritime)",
       "source_url": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
       "summary": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-3300d44c15",
-      "date": "2026-12-17",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Maritime",
-      "event_type": "Public news report",
-      "source_name": "gCaptain (maritime)",
-      "source_url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/",
-      "summary": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-      "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
-      "confidence": "Unverified",
-      "risk_score": 3,
-      "tags": [
-        "rss",
-        "auto-ingested"
-      ],
-      "country_tags": []
-    },
-    {
-      "id": "RSS-a47d3e332a",
-      "date": "2026-12-17",
-      "region": "Global",
-      "location": "Global",
-      "lat": 10.0,
-      "lon": 0.0,
-      "category": "Maritime",
-      "event_type": "Public news report",
-      "source_name": "gCaptain (maritime)",
-      "source_url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/",
-      "summary": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
       "why_it_matters": "Auto-ingested from public RSS; pending analyst annotation.",
       "confidence": "Unverified",
       "risk_score": 3,
